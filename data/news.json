@@ -1,18 +1,428 @@
 {
-  "updatedAt": "2026-12-16T04:00:00.854Z",
-  "updatedAtKST": "2026-12-16 13:00:00 KST",
+  "updatedAt": "2026-12-16T07:14:59.058Z",
+  "updatedAtKST": "2026-12-16 16:14:59 KST",
   "totalCount": 80,
-  "marketRelatedCount": 32,
+  "marketRelatedCount": 33,
   "items": [
     {
-      "title": "Vail’s proxy fight with hedge fund Oasis drags on, legal challenge likely",
+      "title": "입원기간 틀린 서류 냈다고 보험사기…헌재서 혐의 벗어",
+      "summary": "‘하이푸’(자궁근종 초음파 치료) 시술을 받고 당일 퇴원했는데 1박2일 입원으로 적힌 서류를 내 실손보험금을 받은 환자가 헌법재판소 결정으로 보험사기 혐의를 벗었다. 기소유예 처분..",
+      "link": "https://www.mk.co.kr/news/society/12235690",
+      "pubDate": "2026-12-16T07:13:00.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "인천공항에 벤츠 라운지 서비스…VIP의 품격 이어진다",
+      "summary": "#공항에 도착해 차량을 맡기고 출국장에 들어서면 전용 휴식 공간에서 커피 한 잔과 함께 음악을 감상한다. 해외여행을 즐기는 동안 정기점검과 소모품 교환을 마친 차량은 귀국 일정에 ..",
+      "link": "https://www.mk.co.kr/news/business/12235687",
+      "pubDate": "2026-12-16T07:11:43.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "줄 서는 매장 비결? 커피 품질만큼은 타협 없으니까요",
+      "summary": "경남 창원에서 출발한 저가 커피 브랜드 해쉬커피가 '고소한 커피'와 바닐라라떼로 단골을 늘려가고 있다. 1993년생 손보영 대표가 20대 초반 남의 브랜드로 연 첫 카페에서 쓴맛을..",
+      "link": "https://www.mk.co.kr/news/special-edition/12235686",
+      "pubDate": "2026-12-16T07:11:07.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "세라젬 체험부터 뷰티룸까지 … 명동에 찾아온 웰니스 호텔",
+      "summary": "객실에서 LP로 음악을 듣고 세라젬 헬스케어 기기로 피로를 풀 수 있는 호텔이 서울 명동에 문을 열었다. 숙박시설 개발·운영 전문기업 호안그룹이 선보인 웰니스 기반 라이프스타일 호..",
+      "link": "https://www.mk.co.kr/news/special-edition/12235684",
+      "pubDate": "2026-12-16T07:11:06.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "올 연말, 피자로 한판 붙자",
+      "summary": "연말 홈파티 대목을 앞두고 피자업계의 겨울 신메뉴 경쟁이 달아올랐다. 도미노피자가 두 가지 라구 소스에 페퍼 스테이크를 얹은 신제품을 내놨고, 파파존스도 스테이크를 앞세운 신메뉴로..",
+      "link": "https://www.mk.co.kr/news/special-edition/12235685",
+      "pubDate": "2026-12-16T07:11:06.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+      "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
+      "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+      "pubDate": "2026-12-16T07:10:07.000Z",
+      "source": "CNBC",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "서울경제진흥원 ‘스바TV’ 구독자 10만... 실버버튼 받았다",
+      "summary": "직원 출연해 중기·지원사업 소개 블로그·인스타까지 수상 3관왕서울경제진흥원(SBA)의 공식 유튜브 채널 ‘스바TV’가 구독자 10만명을 돌파해 유튜브 실버버튼을 받았다고 16일 밝..",
+      "link": "https://www.mk.co.kr/news/business/12235683",
+      "pubDate": "2026-12-16T07:10:03.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "“이혜영에 사과할 순 있지만”…이상민, ‘40억 대위변제’ 발언에 2차 입장 [전문]",
+      "summary": "가수 이상민이 전처인 이혜영의 ‘채무 40억 원 대위변제’ 발언과 관련해 2차 입장문을 발표하며 명확한 사실관계 확인을 촉구했다. 이상민은 16일 자신의 사회관계망서비스(SNS)에..",
+      "link": "https://www.mk.co.kr/news/society/12235682",
+      "pubDate": "2026-12-16T07:08:43.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "50년 유산균 기술 축적 … 먹고 바르는 스킨케어",
+      "summary": "hy가 50년간 쌓은 유산균 연구를 화장품으로 넓히며 웰니스 뷰티 시장 공략에 나섰다. 자체 개발한 피부 건강 유산균 'HY7714'로 화장품 원료를 만들어 스킨케어 브랜드를 내놨..",
+      "link": "https://www.mk.co.kr/news/special-edition/12235680",
+      "pubDate": "2026-12-16T07:08:25.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "\"7일이내 갓 만든 테라만 팝니다\"… 용리단길 핫플로",
+      "summary": "하이트진로가 생산한 지 7일이 지나지 않은 테라 생맥주만 파는 플래그십 스토어 '테라 리얼펍(TERRA REAL PUB)'을 서울 용산구 용리단길에 열었다. 갓 만든 생맥주의 신선..",
+      "link": "https://www.mk.co.kr/news/special-edition/12235679",
+      "pubDate": "2026-12-16T07:08:24.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "국내서 月100만봉 불티 …'매운맛+크림' 세계 출격",
+      "summary": "올해 5월 나온 농심 '신라면 로제'가 국내에서 월평균 100만봉 넘게 팔리며 하반기 히트상품으로 자리 잡았다. 농심은 북미·유럽에 이어 중남미 대형 유통망까지 뚫은 여세를 몰아 ..",
+      "link": "https://www.mk.co.kr/news/special-edition/12235678",
+      "pubDate": "2026-12-16T07:08:20.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "11월 취업자 증가폭 10만명 밑돌아…청년고용률 31개월째 하락",
+      "summary": "청년고용 코로나 이후 가장 부진 연내 국민일자리 프로젝트 발표내수 한파 등 영향에 지난달 취업자 증가 폭이 5개월 만에 10만명 아래로 내려왔다. 16일 국가데이터처가 발표한 ‘1..",
+      "link": "https://www.mk.co.kr/news/economy/12235677",
+      "pubDate": "2026-12-16T07:08:02.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "배달 앱으로 주문하면 … 30분 만에 \"딩동, 호빵 왔어요\"",
+      "summary": "겨울 간식의 대명사 삼립호빵이 온라인과 퀵커머스를 타고 MZ세대 입맛까지 사로잡았다. 마트와 편의점에서 사 먹던 호빵을 앱으로 주문해 30분 만에 받아보는 소비가 자리 잡으면서 올..",
+      "link": "https://www.mk.co.kr/news/special-edition/12235676",
+      "pubDate": "2026-12-16T07:07:45.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "라테·카푸치노를 집에서… 캡슐커피 다양하게 즐겨요",
+      "summary": "동서식품의 프리미엄 캡슐커피 브랜드 '카누 바리스타'가 머신과 캡슐 종류를 늘리며 취향별 커피 수요 공략에 나섰다. 올해 라테까지 만드는 프리미엄 머신을 새로 내놨고, 겨울을 맞아..",
+      "link": "https://www.mk.co.kr/news/special-edition/12235675",
+      "pubDate": "2026-12-16T07:07:44.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "출시 4년 만에 13억병 팔려… 제로 슈거 소주 대표주자로",
+      "summary": "롯데칠성음료의 제로 슈거 소주 '새로'가 출시 4년여 만에 누적 판매 13억병을 넘어섰다. 올해는 출시 후 첫 리뉴얼과 과일맛 신제품으로 제품군을 넓히며 제로 슈거 소주 대표 주자..",
+      "link": "https://www.mk.co.kr/news/special-edition/12235674",
+      "pubDate": "2026-12-16T07:07:43.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "강달러에 주가 하락 겹치며 원화값 ‘뚝’…이틀새 27.7원 내려",
+      "summary": "1350원대 다시 진입하며 한 달여 만에 최저 경신해 美 연준 긴축 기조 지속에 잠재적 원화 약세 우려도글로벌 달러 강세와 금융시장 전반에 퍼진 위험회피 심리에 달러당 원화값이 ..",
+      "link": "https://www.mk.co.kr/news/economy/12235673",
+      "pubDate": "2026-12-16T07:07:40.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": true
+    },
+    {
+      "title": "Gerresheimer shares rise 5% on private equity takeover interest",
       "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/oasis-says-vail-shareholders-unequivocally-voted-to-elect-chapek-to-board-5088046",
-      "pubDate": "2026-12-16T03:42:18.000Z",
+      "link": "https://www.investing.com/news/stock-market-news/gerresheimer-shares-rise-5-on-private-equity-takeover-interest-93CH-5089063",
+      "pubDate": "2026-12-16T07:01:27.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": false
+    },
+    {
+      "title": "Why is HSBC Hong Kong stock falling today?",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-hsbc--hong-kong-stock-falling-today-93CH-5089053",
+      "pubDate": "2026-12-16T06:58:46.000Z",
       "source": "Investing.com",
       "lang": "en",
       "emoji": "💰",
       "isMarketRelated": true
+    },
+    {
+      "title": "Thyssenkrupp nucera FY sales drop as hydrogen business slows",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/thyssenkrupp-nucera-fy-sales-drop-as-hydrogen-business-slows-93CH-5089052",
+      "pubDate": "2026-12-16T06:57:46.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": false
+    },
+    {
+      "title": "Jefferies sets Dec-27 Nifty target at 29,500 on earnings growth",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/jefferies-sets-dec27-nifty-target-at-29500-on-earnings-growth-93CH-5089049",
+      "pubDate": "2026-12-16T06:54:23.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": true
+    },
+    {
+      "title": "STMicroelectronics launches ST Lumiere, acquires laser tech from Almae",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/stmicroelectronics-launches-st-lumiere-acquires-laser-tech-from-almae-93CH-5089042",
+      "pubDate": "2026-12-16T06:51:22.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": false
+    },
+    {
+      "title": "Top European Bank stocks for 2027, according to Citi",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/top-european-bank-stocks-for-2027-according-to-citi-5089020",
+      "pubDate": "2026-12-16T06:49:03.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": true
+    },
+    {
+      "title": "STMicroelectronics signs second multi-billion deal with AWS for lasers",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/stmicroelectronics-signs-second-multibillion-deal-with-aws-for-lasers-93CH-5089019",
+      "pubDate": "2026-12-16T06:48:48.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": false
+    },
+    {
+      "title": "HSBC to write down $8.5 billion in BoCom stake under accounting change",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/hsbc-to-write-down-85-billion-in-bocom-stake-under-accounting-change-5089016",
+      "pubDate": "2026-12-16T06:47:37.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": false
+    },
+    {
+      "title": "Exclusive-Firms linked to US-blacklisted Inspur shipped $4 billion in servers to ByteDance, records show",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/exclusiveinspurlinked-firms-shipped-4-billion-in-servers-to-bytedance-after-us-blacklist-records-show-5088792",
+      "pubDate": "2026-12-16T06:42:56.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": false
+    },
+    {
+      "title": "Why is Japan Tobacco stock sliding today?",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-sliding-today-93CH-5089005",
+      "pubDate": "2026-12-16T06:40:52.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": true
+    },
+    {
+      "title": "새 비행기 늘어나는데 주가는 뚝…잘나가던 美 기업 '긴장'",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612163161i",
+      "pubDate": "2026-12-16T06:18:18.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "19년째 '구조대'가 안 오는 이유는?…중국 증시 잔혹사 살펴보니",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612151632i",
+      "pubDate": "2026-12-16T06:16:52.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "“토큰상품도 주식처럼”…미래에셋증권, 홍콩서 전용 마켓플레이스 출시",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612163816i",
+      "pubDate": "2026-12-16T06:12:03.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "금감원, 금융보안 전담국 신설…민생특사경 준비단도 출범",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121638946",
+      "pubDate": "2026-12-16T06:00:46.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "\"내년 주식·채권 '6대4' 투자 공식 흔들릴 것…분산투자 유효\"",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612163842i",
+      "pubDate": "2026-12-16T06:00:13.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "[오후시황] 아침엔 '4860', 점심 먹고 오니 '5070'…코스피 반등",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612163758i",
+      "pubDate": "2026-12-16T05:19:09.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "서학 초고수들, 나스닥100 편입 앞둔 앤트로픽 쓸어담아",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612163576i",
+      "pubDate": "2026-12-16T05:07:20.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
+      "summary": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
+      "link": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+      "pubDate": "2026-12-16T05:00:22.000Z",
+      "source": "CNBC",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "\"또 다른 여성들 있었다\"…젠슨 황, 혼외관계 추가 인정",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121636567",
+      "pubDate": "2026-12-16T05:00:02.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "싼 주식과 오를 주식은 다르다…가치주 선별의 기술",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612148830i",
+      "pubDate": "2026-12-16T04:46:40.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "'외국인 탓인 줄 알았는데'…100조 넘게 산 개미들 무슨 일이 [분석+]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121634626",
+      "pubDate": "2026-12-16T04:41:11.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "[속보] \"미중, 반도체 분야 협력과 호혜·윈윈 실현 동의\"",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121636207",
+      "pubDate": "2026-12-16T04:36:09.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "[속보] 트럼프 \"대만정책 불변…대만 지도자 행동 지지 안해\"[신화통신]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121636167",
+      "pubDate": "2026-12-16T04:35:07.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "[속보] \"미중 정상, 한반도·일본 문제 등 의견 교환\"",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121636117",
+      "pubDate": "2026-12-16T04:34:21.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+      "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
+      "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "pubDate": "2026-12-16T04:13:32.000Z",
+      "source": "CNBC",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "1년 새 안철수 재산 '4000억' 불었다…안랩 주가 급등 '대박'",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121635527",
+      "pubDate": "2026-12-16T03:43:14.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
     },
     {
       "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
@@ -22,116 +432,6 @@
       "source": "CNBC",
       "lang": "en",
       "emoji": "📊",
-      "isMarketRelated": true
-    },
-    {
-      "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/tsmc-picks-texas-for-new-226-billion-chip-campus-governor-says-5088807",
-      "pubDate": "2026-12-16T03:36:18.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": false
-    },
-    {
-      "title": "Asia stocks dip as AI concerns, hawkish Fed outlook weigh",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-5088818",
-      "pubDate": "2026-12-16T03:33:12.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": true
-    },
-    {
-      "title": "강원 동서남북 도로망 대폭 확충… 교통 접근성 높인다",
-      "summary": "고속도로 4개 노선 국가계획 반영 국도·국지도 14개 건설사업 추진강원 동서남북을 잇는 도로망이 대폭 확충된다. 정부의 고속도로와 국도·국지도 건설계획에 강원지역 주요 도로사업이 ..",
-      "link": "https://www.mk.co.kr/news/society/12235481",
-      "pubDate": "2026-12-16T03:22:36.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
-      "title": "Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
-      "pubDate": "2026-12-16T03:18:34.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": true
-    },
-    {
-      "title": "Anthropic CEO Dario Amodei named Time’s ’Person of the Year’",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-ceo-dario-amodei-named-times-person-of-the-year-5088804",
-      "pubDate": "2026-12-16T03:18:22.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": false
-    },
-    {
-      "title": "Exclusive-Inspur-linked firms shipped $4 billion in servers to ByteDance after US blacklist, records show",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/exclusiveinspurlinked-firms-shipped-4-billion-in-servers-to-bytedance-after-us-blacklist-records-show-5088792",
-      "pubDate": "2026-12-16T03:12:22.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": false
-    },
-    {
-      "title": "US fires six air traffic controllers for timecard fraud, including two in New York after deadly crash",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/us-fires-air-traffic-controllers-for-time-card-fraud-5088110",
-      "pubDate": "2026-12-16T03:06:54.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": true
-    },
-    {
-      "title": "TSMC picks Texas site for $22.6 bln chip plant in Brazos County",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/tsmc-picks-texas-site-for-226-bln-chip-plant-in-brazos-county-93CH-5088790",
-      "pubDate": "2026-12-16T03:02:26.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": false
-    },
-    {
-      "title": "‘네이버 12조 빅딜’ 브룩필드 “GPU 가진 곳은 금광 위에 앉아있는셈”",
-      "summary": "박준우 브룩필드자산운용 韓대표 엔비디아 GPU 공급계약 납입 앞둬 네이버 대규모 지급보증 우려에 “수요 충분해 오히려 속도조절 중” “현금흐름으로 충분히 감당 가능”“현재 그래픽처..",
-      "link": "https://www.mk.co.kr/news/stock/12235411",
-      "pubDate": "2026-12-16T03:01:00.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": true
-    },
-    {
-      "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports-5088665",
-      "pubDate": "2026-12-16T03:00:18.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": true
-    },
-    {
-      "title": "Why is NVIDIA stock falling after-hours today?",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-falling-afterhours-today-93CH-5088780",
-      "pubDate": "2026-12-16T02:57:02.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
       "isMarketRelated": true
     },
     {
@@ -145,76 +445,6 @@
       "isMarketRelated": true
     },
     {
-      "title": "미래에셋증권 홍콩법인, 앱에서 토큰상품 주문하는 ‘RWA 아레나’ 출시",
-      "summary": "토큰화 상품 조회·청약 가능 첫 상품은 커버드콜 ETF 예정미래에셋증권 홍콩법인이 실물연계자산(RWA)을 토큰화한 상품을 글로벌 투자 플랫폼 MAPS에서 주문할 수 있는 토큰화 자..",
-      "link": "https://www.mk.co.kr/news/stock/12235465",
-      "pubDate": "2026-12-16T02:35:30.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
-      "title": "건설사 안전관리 ‘미흡’ 비중 절반 이하로…호반산업 시공사 유일 최고등급",
-      "summary": "국토부, 공공 건설공사 안전 평가 호반산업 3년 연속 ‘매우 우수’ LH·서울시는 최하위 등급 받아공공 건설현장에서 안전관리가 미흡하다는 평가를 받은 건설사 비중이 1년 새 절반 ..",
-      "link": "https://www.mk.co.kr/news/realestate/12235464",
-      "pubDate": "2026-12-16T02:34:48.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
-      "title": "속도 내던 대치 은마, 내년 5월부터 10개월간 이주",
-      "summary": "강남구, 이주 기간 두 배로 늘려 개포주공6·7단지 내년 1월 말 이주서울 강남 재건축 대장주인 대치동 은마아파트가 내년 5월부터 10개월에 걸쳐 이주에 나선다. 강남구는 대규모 ..",
-      "link": "https://www.mk.co.kr/news/realestate/12235463",
-      "pubDate": "2026-12-16T02:34:28.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
-      "title": "대전시 온통대전 개인정보 유출 가능성… 관계 당국 긴급 대응",
-      "summary": "대전시의 지역화폐 온통대전에서 개인정보 유출 가능성이 제기돼 관계 당국이 대응에 나섰다. 대전시와 나이스정보통신, 하나은행, 하나카드는 16일 대전시청에서 합동 브리핑을 열고 온통..",
-      "link": "https://www.mk.co.kr/news/society/12235461",
-      "pubDate": "2026-12-16T02:32:53.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
-      "title": "“70년간 공짜로 쓴 땅, 이제 돈 내라”…포천시, 국방부에 연 12억 사용료 부과 추진",
-      "summary": "경기 포천시가 옛 육군 6군단 부지 내 시유지 반환 및 교환 협상이 무산될 경우 내년부터 국방부에 연간 약 12억원의 시유지 사용료를 부과하기로 했다. 국가안보를 이유로 70여년간..",
-      "link": "https://www.mk.co.kr/news/society/12235460",
-      "pubDate": "2026-12-16T02:31:55.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
-      "title": "서울 토허구역 실거주 확인, 내년 5월부터 휴대전화로",
-      "summary": "토지거래허가 신청 급증 용산구 시범운영 거쳐 확대내년 5월부터 서울 토지거래허가구역 내 주택을 매수한 사람은 휴대전화로 실거주 여부를 확인받을 수 있게 된다. 토지거래허가구역이 서..",
-      "link": "https://www.mk.co.kr/news/realestate/12235459",
-      "pubDate": "2026-12-16T02:30:34.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
-      "title": "내일 출근길 전국 대부분 비·눈…강원 북부 산지 15㎝ 이상 쌓이는 곳도 [날씨]",
-      "summary": "17일까지 제주에 10~60㎜ 비 수도권은 5~20㎜ 늦은 오후부터 맑아져 서울 아침 3도·낮 5도목요일인 17일은 전국 대부분 지역에 오전까지 비나 눈이 내리겠다. 강원 북부 산..",
-      "link": "https://www.mk.co.kr/news/society/12235455",
-      "pubDate": "2026-12-16T02:30:09.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
       "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
       "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
       "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
@@ -225,36 +455,6 @@
       "isMarketRelated": false
     },
     {
-      "title": "해커와 손잡은 금융그룹",
-      "summary": "신한, 스틸리언과 협약 공격자 논으로 허점 찾아인공지능(AI)을 활용한 사이버 공격이 갈수록 정교해지면서 금융회사가 해커와 협업을 시도하고 있다. 공격자의 시각에서 보안 허점을 ..",
-      "link": "https://www.mk.co.kr/news/economy/12235454",
-      "pubDate": "2026-12-16T02:29:57.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": true
-    },
-    {
-      "title": "145억 땅 근저당 없이 산 김어준…3500만뷰 토스트 알바엔 “저게 뭐가 대단”",
-      "summary": "방송인 김어준씨가 대표로 있는 딴지그룹이 서울 마포구 아현동 토지를 145억원에 매입한 가운데 김씨가 최근 3500만회가 넘는 조회수를 기록한 이삭토스트 아르바이트생의 영상에 대해..",
-      "link": "https://www.mk.co.kr/news/society/12235452",
-      "pubDate": "2026-12-16T02:29:45.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
-      "title": "국가인재경영연구원, ‘장관 역량검증 지표 체계’ 한국행정학회서 검증",
-      "summary": "“인사청문회, 신상 중심에서 역량 기반 검증으로 전환해야”국가인재경영연구원(이사장 민경찬, 이하 연구원)은 지난 11일 아주대학교 연암관에서 열린 ‘2026 한국행정학회 동계학술대..",
-      "link": "https://www.mk.co.kr/news/politics/12235451",
-      "pubDate": "2026-12-16T02:29:35.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
       "title": "KB증권, 신보 유동화수익증권 1·2차 발행 주관",
       "summary": "",
       "link": "https://www.hankyung.com/article/2026121634066",
@@ -262,36 +462,6 @@
       "source": "한국경제",
       "lang": "ko",
       "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "위블록, 글로벌 부동산 토큰화 나선다…SGC와 업무협약",
-      "summary": "스타벅스 임차 빌딩부터 사업 추진 국내외 임대 부동산 토큰화 나서 호텔·물류센터·데이터센터로 확대블록체인 기반 디지털 투자 플랫폼 위블록이 글로벌 투자사 스트락츠드 그로스 캐피탈(..",
-      "link": "https://www.mk.co.kr/news/stock/12235444",
-      "pubDate": "2026-12-16T02:22:39.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
-      "title": "아이에이, 리벨리온 NPU로 AI 데이터센터 상용화 추진",
-      "summary": "리벨리온 2세대 NPU 리벨100 활용 자체 클라우드·AI 플랫폼 연동 아일랜드 거점으로 유럽 진출 추진아이에이가 리벨리온의 국산 인공지능(AI) 반도체를 활용한 AI 데이터센터 ..",
-      "link": "https://www.mk.co.kr/news/business/12235440",
-      "pubDate": "2026-12-16T02:18:09.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": true
-    },
-    {
-      "title": "“파랑·초록 차이까지 생생”… LG, 쿼드 컬러 TV 출사표",
-      "summary": "CES서 공개할 차세대 TV 세계 최초 광원·필터 결합 독자 쿼드 컬러 필터 적용 알아서 맥락 짚는 똑똑한 AILG전자는 내년 1월 CES 2027에서 116형 RGB TV 신제품..",
-      "link": "https://www.mk.co.kr/news/business/12235437",
-      "pubDate": "2026-12-16T02:15:30.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
       "isMarketRelated": false
     },
     {
@@ -485,116 +655,6 @@
       "isMarketRelated": false
     },
     {
-      "title": "코스피, 추가 긴축 우려에 장 초반 2.6%↓…코스닥도 1% 하락",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026121626766",
-      "pubDate": "2026-12-16T00:06:41.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": true
-    },
-    {
-      "title": "양자컴퓨터 공포에 떨 때…남몰래 90% 뛴 ETF 있었다",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612162654i",
-      "pubDate": "2026-12-16T00:04:39.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "삼전닉스 떨어져도 믿었더니…'피난처' 추락에 개미들 멘붕 [종목+]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2026121626156",
-      "pubDate": "2026-12-15T23:57:05.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "산타랠리 전 '마지막 투매' 경고등…골드만이 고른 AI 다음 종목은? [빈난새의 빈틈없이 마켓]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612162619i",
-      "pubDate": "2026-12-15T23:52:21.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": true
-    },
-    {
-      "title": "초고수들, 삼전닉스 하락하자 '줍줍'…인버스·로봇 차익실현",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612162548i",
-      "pubDate": "2026-12-15T23:45:02.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "오라클 10% 폭등에도 꺾어진 반등…나스닥·다우 올해 마이너스 전환 [김현석의 월스트리트나우]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612162521i",
-      "pubDate": "2026-12-15T23:31:00.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": true
-    },
-    {
-      "title": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
-      "summary": "Starbucks CEO Brian Niccol said his turnaround strategy is paying off.",
-      "link": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
-      "pubDate": "2026-12-15T23:30:07.000Z",
-      "source": "CNBC",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
-    },
-    {
-      "title": "\"삼전닉스, 내년 주주환원 400조 가능…전고점 다시 간다\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612087525i",
-      "pubDate": "2026-12-15T23:30:02.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "IFRS18 도입에…지주사 이익도 요동친다",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202610266135i",
-      "pubDate": "2026-12-15T23:22:01.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "흑자 기업이 적자로…IFRS18 도입에 성과급·기업여신도 영향권",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202610266149i",
-      "pubDate": "2026-12-15T23:21:01.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
-      "summary": "Mandi Woodruff-Santos writes about leading with honesty and the challenges facing Black female founders in the wake of the Uncle Nearest case.",
-      "link": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
-      "pubDate": "2026-12-15T23:05:19.000Z",
-      "source": "CNBC",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": false
-    },
-    {
       "title": "[속보] 트럼프 \"젠슨 황 홀대하면 중국 갈 수도…그는 반도체 천재\"",
       "summary": "",
       "link": "https://www.hankyung.com/article/2026121624697",
@@ -635,16 +695,6 @@
       "isMarketRelated": false
     },
     {
-      "title": "\"안녕 대신 꼭 안아줄게\"…日 동물원에 6000명 줄 선 이유",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612162429H",
-      "pubDate": "2026-12-15T22:29:40.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
       "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
       "summary": "Kalshi's briefs come after the CFTC's finalized rule earlier this month that would decide whether event contracts are contrary to the public interest.",
       "link": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
@@ -652,16 +702,6 @@
       "source": "CNBC",
       "lang": "en",
       "emoji": "📊",
-      "isMarketRelated": false
-    },
-    {
-      "title": "\"대학 2학년도 채용\"…역대급 구인난에 '초강수' 꺼낸 나라 [도쿄나우]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612162407i",
-      "pubDate": "2026-12-15T22:06:35.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
       "isMarketRelated": false
     },
     {
@@ -685,16 +725,6 @@
       "isMarketRelated": false
     },
     {
-      "title": "日, 안보 3문서에 핵잠수함 도입 명기…\"신속히 결론\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612162384i",
-      "pubDate": "2026-12-15T21:46:18.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
       "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
       "summary": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.",
       "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
@@ -703,16 +733,6 @@
       "lang": "en",
       "emoji": "📊",
       "isMarketRelated": false
-    },
-    {
-      "title": "日국채 사들이는 외국인…장기금리 7개월 만에 최저",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612162374i",
-      "pubDate": "2026-12-15T21:37:52.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": true
     },
     {
       "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
@@ -745,36 +765,6 @@
       "isMarketRelated": true
     },
     {
-      "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
-      "summary": "Julia Spina compares Apple’s implied and realized volatility with the S&P 500 and explains the payoff and risks of a January iron condor.",
-      "link": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
-      "pubDate": "2026-12-15T20:10:10.000Z",
-      "source": "CNBC",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
-    },
-    {
-      "title": "트럼프 말 끝나자 바로 반격…시진핑, 대놓고 직격탄 날렸다 [이상은의 워싱턴나우]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202612152090i",
-      "pubDate": "2026-12-15T20:00:03.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": true
-    },
-    {
-      "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-      "summary": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.",
-      "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-      "pubDate": "2026-12-15T18:04:42.000Z",
-      "source": "CNBC",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": false
-    },
-    {
       "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
       "summary": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push",
       "link": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
@@ -783,6 +773,16 @@
       "lang": "en",
       "emoji": "📊",
       "isMarketRelated": true
+    },
+    {
+      "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+      "summary": "It marks the Reserve Bank of Australia’s first gold divestment in almost 30 years.",
+      "link": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+      "pubDate": "2026-12-15T12:45:08.000Z",
+      "source": "CNBC",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": false
     },
     {
       "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
