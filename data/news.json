@@ -1,168 +1,398 @@
 {
-  "updatedAt": "2026-12-16T13:54:13.117Z",
-  "updatedAtKST": "2026-12-16 22:54:13 KST",
-  "totalCount": 50,
-  "marketRelatedCount": 25,
+  "updatedAt": "2026-12-16T19:13:20.753Z",
+  "updatedAtKST": "2026-12-17 04:13:20 KST",
+  "totalCount": 80,
+  "marketRelatedCount": 38,
   "items": [
     {
-      "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
-      "summary": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
-      "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-      "pubDate": "2026-12-16T13:52:39.000Z",
+      "title": "Here’s how to get your spark back at work",
+      "summary": "U.S. worker engagement fell to 29% this year — the lowest it’s been since 2011.",
+      "link": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
+      "pubDate": "2026-12-16T19:04:00.000Z",
+      "source": "MarketWatch",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": false
+    },
+    {
+      "title": "Pending home sales, jobless claims, and Philly Fed among key data due Thursday",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/pending-home-sales-jobless-claims-and-philly-fed-among-key-data-due-thursday-93CH-5090743",
+      "pubDate": "2026-12-16T19:00:59.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": true
+    },
+    {
+      "title": "Micron, Accenture, Nike, and more set to report earnings Thursday",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/micron-accenture-nike-and-more-set-to-report-earnings-thursday-93CH-5090741",
+      "pubDate": "2026-12-16T19:00:37.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": true
+    },
+    {
+      "title": "JPMorgan, Bank of America to help finance US chip plants, Nikkei reports",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/jpmorgan-bank-of-america-to-help-finance-us-chip-plants-nikkei-reports-5090668",
+      "pubDate": "2026-12-16T19:00:36.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": false
+    },
+    {
+      "title": "Brett Icahn quits his father’s firm as $1.4 billion debt deadline looms",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/brett-icahn-quits-his-fathers-firm-as-14-billion-debt-deadline-looms-5090733",
+      "pubDate": "2026-12-16T18:54:33.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": false
+    },
+    {
+      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+      "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+      "pubDate": "2026-12-16T18:52:01.000Z",
+      "source": "CNBC",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "Bond-market warnings about an economic slowdown are growing louder by the day",
+      "summary": "Credit spreads are pushing higher, as pain in markets spreads beyond stocks.",
+      "link": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
+      "pubDate": "2026-12-16T18:49:00.000Z",
+      "source": "MarketWatch",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "US Justice Department targeted in AI-powered cyberattacks, Forbes reports",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/us-justice-department-targeted-in-aipowered-cyberattacks-forbes-reports-5090732",
+      "pubDate": "2026-12-16T18:48:25.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": true
+    },
+    {
+      "title": "S&P cuts Icahn Enterprises rating amid portfolio losses",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/sp-cuts-icahn-enterprises-rating-amid-portfolio-losses-5090730",
+      "pubDate": "2026-12-16T18:46:58.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": true
+    },
+    {
+      "title": "Why is Agomab Therapeutics stock surging today?",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-agomab-therapeutics-stock-surging-today-93CH-5090727",
+      "pubDate": "2026-12-16T18:45:58.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": true
+    },
+    {
+      "title": "Why is CareDx stock surging today?",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-caredx-stock-surging-today-93CH-5090726",
+      "pubDate": "2026-12-16T18:45:52.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": true
+    },
+    {
+      "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+      "summary": "Democrats have vowed when they take majorities in the House and Senate in January to prioritize regulating AI.",
+      "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+      "pubDate": "2026-12-16T18:44:55.000Z",
+      "source": "CNBC",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "Altria, Japan Tobacco sweeten Imperial bid to $36.4 billion after two rejections",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-raise-imperial-bid-to-364-billion-after-two-rejections-5090590",
+      "pubDate": "2026-12-16T18:37:31.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": false
+    },
+    {
+      "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports-5088665",
+      "pubDate": "2026-12-16T18:37:12.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": true
+    },
+    {
+      "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+      "summary": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
+      "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+      "pubDate": "2026-12-16T18:35:10.000Z",
       "source": "CNBC",
       "lang": "en",
       "emoji": "📊",
       "isMarketRelated": false
     },
     {
-      "title": "Plunging gas prices give shoppers a boost. Retail sales rose sharply in November.",
-      "summary": "U.S. economy was growing solidly at year end",
-      "link": "https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185?mod=mw_rss_topstories",
-      "pubDate": "2026-12-16T13:46:00.000Z",
+      "title": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.",
+      "summary": "Is bitcoin’s slump an AI-driven existential threat or just normal market noise?",
+      "link": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
+      "pubDate": "2026-12-16T18:30:00.000Z",
       "source": "MarketWatch",
       "lang": "en",
       "emoji": "📊",
       "isMarketRelated": true
-    },
-    {
-      "title": "European shares slide for 5th session to 3-week lows amid AI woes",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/european-shares-slide-for-5th-session-to-2week-lows-amid-ai-woes-5089106",
-      "pubDate": "2026-12-16T13:45:26.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": true
-    },
-    {
-      "title": "Principal Financial and Allstate say its outages were no big deal. The stock market says otherwise.",
-      "summary": "Cyberattacks are on the rise and investors are worried, even as companies try to play down the events.",
-      "link": "https://www.marketwatch.com/story/principal-financial-and-allstate-say-its-outages-were-no-big-deal-the-stock-market-says-otherwise-0bbbc9b4?mod=mw_rss_topstories",
-      "pubDate": "2026-12-16T13:45:00.000Z",
-      "source": "MarketWatch",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
-    },
-    {
-      "title": "Databricks valued at $236 billion in latest funding round",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/databricks-valued-at-236-billion-in-latest-funding-round-5090133",
-      "pubDate": "2026-12-16T13:42:52.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": false
-    },
-    {
-      "title": "AppLovin vs. The Trade Desk: growth quality against valuation upside",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/applovin-vs-the-trade-desk-growth-quality-against-valuation-upside-93CH-5090132",
-      "pubDate": "2026-12-16T13:42:45.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": true
-    },
-    {
-      "title": "AI anxiety moves from layoff worries to existential fears",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/ai-anxiety-moves-from-layoff-worries-to-existential-fears-5089990",
-      "pubDate": "2026-12-16T13:42:21.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": true
-    },
-    {
-      "title": "Databricks raises $4 billion at $236 billion valuation as revenue surges",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/databricks-raises-4-billion-at-236-billion-valuation-as-revenue-surges-5090122",
-      "pubDate": "2026-12-16T13:40:30.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": true
-    },
-    {
-      "title": "US lawmakers set to vote Wednesday on aviation safety legislation",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-set-to-vote-wednesday-on-aviation-safety-legislation-5090069",
-      "pubDate": "2026-12-16T13:37:17.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": false
-    },
-    {
-      "title": "Meta launches teen safety controls for Instagram, Facebook in US",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/meta-launches-teen-safety-controls-for-instagram-facebook-in-us-5090114",
-      "pubDate": "2026-12-16T13:36:45.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": false
-    },
-    {
-      "title": "U.S. stock futures gain amid fresh recovery attempt powered by tech names",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-as-rate-hike-fears-tech-losses-batter-wall-st-5088692",
-      "pubDate": "2026-12-16T13:36:35.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": true
-    },
-    {
-      "title": "European luxury stocks hit four-year lows as 2027 recovery hopes fade",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/european-luxury-stocks-hit-fouryear-lows-as-2027-recovery-hopes-fade-5090109",
-      "pubDate": "2026-12-16T13:36:29.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": true
-    },
-    {
-      "title": "GE Vernova vs. Siemens Energy vs. Schneider: Where is the best upside?",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/ge-vernova-vs-siemens-energy-vs-schneider-where-is-the-best-upside-93CH-5090104",
-      "pubDate": "2026-12-16T13:34:21.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": false
-    },
-    {
-      "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
-      "summary": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.",
-      "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
-      "pubDate": "2026-12-16T13:33:00.000Z",
-      "source": "MarketWatch",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": false
-    },
-    {
-      "title": "Is Warren Buffett’s will transparent in a good way — or ‘a little crazy’?",
-      "summary": "When you’re planning for yourself, you might choose a trust instead to protect your heirs.",
-      "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
-      "pubDate": "2026-12-16T13:32:00.000Z",
-      "source": "MarketWatch",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": false
     },
     {
       "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
       "summary": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
       "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-      "pubDate": "2026-12-16T13:28:10.000Z",
+      "pubDate": "2026-12-16T18:21:38.000Z",
       "source": "CNBC",
       "lang": "en",
       "emoji": "📊",
       "isMarketRelated": true
+    },
+    {
+      "title": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
+      "summary": "Mike Khouw shows how a January put spread on QQQ could cushion a further tech sell-off, with protection capped below the lower strike.",
+      "link": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html",
+      "pubDate": "2026-12-16T18:19:10.000Z",
+      "source": "CNBC",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "Don’t blame your doctor for being burned out and distracted. Take these steps instead to make sure you’re heard.",
+      "summary": "I’m an ER doctor. When I needed care, I felt gaslit in the exam room. Here’s what I’ll do next time.",
+      "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
+      "pubDate": "2026-12-16T18:19:00.000Z",
+      "source": "MarketWatch",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": false
+    },
+    {
+      "title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
+      "summary": "The Commerce Secretary is widely seen as being at risk of getting pushed out of his post.",
+      "link": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
+      "pubDate": "2026-12-16T18:15:00.000Z",
+      "source": "MarketWatch",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
+      "summary": "We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been",
+      "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
+      "pubDate": "2026-12-16T18:14:00.000Z",
+      "source": "MarketWatch",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": false
+    },
+    {
+      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "pubDate": "2026-12-16T18:09:56.000Z",
+      "source": "CNBC",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "How AI helped us plan a trip to Italy on our Social Security budget — and save hundreds of dollars",
+      "summary": "Using AI to hammer out accommodations, transportation, activities, tours and restaurants.",
+      "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+      "pubDate": "2026-12-16T18:04:00.000Z",
+      "source": "MarketWatch",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+      "summary": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin",
+      "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+      "pubDate": "2026-12-16T18:01:41.000Z",
+      "source": "CNBC",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
+      "summary": "United Airlines is appointing Vasu Raja, who was ousted from American in 2024, to run its loyalty program.",
+      "link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
+      "pubDate": "2026-12-16T17:57:28.000Z",
+      "source": "CNBC",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+      "summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
+      "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+      "pubDate": "2026-12-16T17:52:01.000Z",
+      "source": "CNBC",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "Software stocks could stage a comeback next year — and these 6 were just named top picks",
+      "summary": "Oracle, Snowflake and Twilio are among the software companies that don’t get enough credit from investors, according to Mizuho analysts.",
+      "link": "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories",
+      "pubDate": "2026-12-16T17:35:00.000Z",
+      "source": "MarketWatch",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+      "summary": "President Trump was found liable for defaming the writer E. Jean Carroll when he denied her allegation that he raped her in a New York City department",
+      "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
+      "pubDate": "2026-12-16T17:18:16.000Z",
+      "source": "CNBC",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+      "summary": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+      "pubDate": "2026-12-16T17:16:00.000Z",
+      "source": "MarketWatch",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+      "summary": "“My career was in finance, so I am savvier than many about money.”",
+      "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "pubDate": "2026-12-16T17:15:00.000Z",
+      "source": "MarketWatch",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": false
+    },
+    {
+      "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
+      "summary": "Cox Automotive forecasts 16.2 million U.S. new vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026.",
+      "link": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
+      "pubDate": "2026-12-16T16:59:29.000Z",
+      "source": "CNBC",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": false
+    },
+    {
+      "title": "Apple announces $8.5 billion deal with Micron for memory",
+      "summary": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
+      "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+      "pubDate": "2026-12-16T16:42:26.000Z",
+      "source": "CNBC",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": false
+    },
+    {
+      "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+      "summary": "Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acqui",
+      "link": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+      "pubDate": "2026-12-16T16:39:42.000Z",
+      "source": "CNBC",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+      "summary": "Homebuilder sentiment in December dropped to a 15-year low, as builders struggle with higher interest rates, economic uncertainty and higher costs.",
+      "link": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+      "pubDate": "2026-12-16T15:27:07.000Z",
+      "source": "CNBC",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "AI 거품보다 무서운 사이버 공격…월가가 꼽은 내년 최대 리스크[월가 업&다운]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612174945i",
+      "pubDate": "2026-12-16T15:26:41.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "애플과 85억달러 계약에 마이크론 6% 급등…엔비디아도 반등 [월가 업&다운]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612174937i",
+      "pubDate": "2026-12-16T15:10:59.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "CXMT로 이직한 韓엔지니어 … 中 구금 3년 만에 징역 8년형",
+      "summary": "중국에서 반간첩법 위반 혐의로 구금됐던 한국인 반도체 엔지니어가 체포된 지 약 3년 만에 실형을 선고받았다. 로이터통신에 따르면 중국 안후이성 허페이시 중급인민법원은 16일 삼성전..",
+      "link": "https://www.mk.co.kr/news/society/12236131",
+      "pubDate": "2026-12-16T14:45:02.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": true
+    },
+    {
+      "title": "마르고 느린 사람 기대수명 '최악'…영국 47만명 분석 결과",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121642727",
+      "pubDate": "2026-12-16T14:09:58.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "\"샤워타월 굳이 쓸 필요 없다\"…피부과 전문의의 경고",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121648937",
+      "pubDate": "2026-12-16T13:57:36.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
     },
     {
       "title": "과일·채소·우유 공급 다 꼬였다?…호주 국민마트 ‘연말 악몽’ 이유가",
@@ -175,70 +405,20 @@
       "isMarketRelated": false
     },
     {
-      "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
-      "summary": "“The world has changed, and Big Tech dividend policy should change with it,” notes an analyst at DataTrek.",
-      "link": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
-      "pubDate": "2026-12-16T13:04:00.000Z",
-      "source": "MarketWatch",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
-    },
-    {
-      "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
-      "summary": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, creating a new way to monetize AI through its existing services ",
-      "link": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-      "pubDate": "2026-12-16T13:00:01.000Z",
-      "source": "CNBC",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
-    },
-    {
-      "title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
-      "summary": "The Commerce Secretary is widely seen as being at risk of getting pushed out of his post.",
-      "link": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
-      "pubDate": "2026-12-16T13:00:00.000Z",
-      "source": "MarketWatch",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
+      "title": "중국인 반토막 난 일본…한국인 관광객 천만명 뚫었다",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121648607",
+      "pubDate": "2026-12-16T12:59:02.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
     },
     {
       "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
       "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
       "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
       "pubDate": "2026-12-16T12:55:28.000Z",
-      "source": "CNBC",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
-    },
-    {
-      "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
-      "summary": "Rory McIlroy will team up with golf course architect Gil Hanse to design a new championship course for the 2031 Ryder Cup at Camiral on Spain's Costa ",
-      "link": "https://www.cnbc.com/2026/12/16/rory-mcilroy-to-design-2031-ryder-cup-golf-course-in-spain-.html",
-      "pubDate": "2026-12-16T12:53:55.000Z",
-      "source": "CNBC",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
-    },
-    {
-      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-      "summary": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin",
-      "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-      "pubDate": "2026-12-16T12:44:33.000Z",
-      "source": "CNBC",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
-    },
-    {
-      "title": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
-      "summary": "AstraZeneca is betting up to $11 billion on Rhythm’s drugs for rare forms of obesity, a far smaller market than the one driving today’s boom in GLP-1 ",
-      "link": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html",
-      "pubDate": "2026-12-16T12:35:53.000Z",
       "source": "CNBC",
       "lang": "en",
       "emoji": "📊",
@@ -255,26 +435,6 @@
       "isMarketRelated": false
     },
     {
-      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-      "summary": "“My career was in finance, so I am savvier than many about money.”",
-      "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-      "pubDate": "2026-12-16T12:15:00.000Z",
-      "source": "MarketWatch",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": false
-    },
-    {
-      "title": "The ‘godfather’ of technical analysis expected a stock-market correction. What he sees now is worse.",
-      "summary": "What Ralph Acampora needs to see before calling a bottom. Plus, Trump Media’s nuclear bet, how your net worth stacks up for your age and a cancer-scre",
-      "link": "https://www.marketwatch.com/story/the-godfather-of-technical-analysis-expected-a-stock-market-correction-what-he-sees-now-is-worse-acbc285c?mod=mw_rss_topstories",
-      "pubDate": "2026-12-16T12:10:00.000Z",
-      "source": "MarketWatch",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
-    },
-    {
       "title": "한국 들어간 엔비디아 칩까지 조사…美 “中 우회유출 내역 제출해야”",
       "summary": "반도체 밀반출 고강도 조사미국 의회가 상무부에 한국을 포함한 10개국에 대한 인공지능(AI) 반도체 수출 허가 예외 규정 적용 내역을 제출하라고 요구했다. 첨단 반도체의 중국 밀반..",
       "link": "https://www.mk.co.kr/news/world/12236053",
@@ -285,53 +445,13 @@
       "isMarketRelated": false
     },
     {
-      "title": "Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deals, new calculations show",
-      "summary": "One analyst has recalculated numbers to show just how cozy those relationship are.",
-      "link": "https://www.marketwatch.com/story/inside-the-artificial-intelligence-money-loop-97-of-chip-makers-revenue-is-tied-to-circular-deals-new-calculations-show-ec03e4b3?mod=mw_rss_topstories",
-      "pubDate": "2026-12-16T12:05:00.000Z",
-      "source": "MarketWatch",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": false
-    },
-    {
-      "title": "The mortgage market is 'frozen,' says MBA economist",
-      "summary": "Mortgage demand hasn't been moving for several weeks, even as interest rates come down very slightly. Borrowers and buyers alike are finding little in",
-      "link": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
-      "pubDate": "2026-12-16T12:00:01.000Z",
-      "source": "CNBC",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
-    },
-    {
-      "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
-      "summary": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
-      "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-      "pubDate": "2026-12-16T12:00:01.000Z",
-      "source": "CNBC",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": false
-    },
-    {
-      "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
-      "summary": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on ",
-      "link": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
-      "pubDate": "2026-12-16T12:00:01.000Z",
-      "source": "CNBC",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
-    },
-    {
-      "title": "Can I ask for more severance pay? I’m scared they’ll just fire me.",
-      "summary": "“I opted out of going through a formal PIP process, and that choice is saving everyone so much time and effort.”",
-      "link": "https://www.marketwatch.com/story/whats-a-smart-way-to-ask-for-more-severance-pay-im-scared-theyll-retract-the-offer-and-just-fire-me-eb252dc8?mod=mw_rss_topstories",
-      "pubDate": "2026-12-16T11:59:00.000Z",
-      "source": "MarketWatch",
-      "lang": "en",
-      "emoji": "📊",
+      "title": "기적의 비만약 마운자로의 배신…실제 감량 효과는 '반토막'",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121648197",
+      "pubDate": "2026-12-16T11:58:45.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
       "isMarketRelated": false
     },
     {
@@ -345,13 +465,33 @@
       "isMarketRelated": false
     },
     {
-      "title": "CCTV에도 찍혔는데…직장동료, 차에 밀어 숨졌는데 “붙잡으려 했다” 주장",
+      "title": "직장동료 차 앞으로 밀어 사망…피의자는 “붙잡으려 했을 뿐” 주장",
       "summary": "직장 동료를 달리는 차량 앞으로 밀어 숨지게 한 혐의로 구속된 50대 남성이 범행을 부인하고 있다. 경찰은 CCTV 영상 등을 토대로 범행 정황을 확인하고 동기 규명에 수사력을 집..",
       "link": "https://www.mk.co.kr/news/society/12236038",
       "pubDate": "2026-12-16T11:41:11.000Z",
       "source": "매일경제",
       "lang": "ko",
       "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "\"러트닉, 삼성 지분 15% 요구…李대통령 격분, 방미 취소 경고도\"",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121648221",
+      "pubDate": "2026-12-16T11:01:09.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "SK하이닉스가 잘나가니 '돈방석'…다시 '황제주' 노리는 종목 [분석+]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121643106",
+      "pubDate": "2026-12-16T11:00:04.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
       "isMarketRelated": false
     },
     {
@@ -385,6 +525,16 @@
       "isMarketRelated": false
     },
     {
+      "title": "\"여기가 내 나라\"…인종차별 당한 한국계 미군의 돌려차기 화제 [영상]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612163809H",
+      "pubDate": "2026-12-16T10:32:01.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
       "title": "TSMC, 美 텍사스에도 30조원 투자",
       "summary": "세계 최대 파운드리(반도체 위탁생산) 업체인 대만 TSMC가 226억달러(약 30조5000억원)를 투자해 미국 텍사스주에 2나노미터(㎚·1㎚는 10억분의 1ｍ) 공정 반도체 공장을..",
       "link": "https://www.mk.co.kr/news/world/12235990",
@@ -393,16 +543,6 @@
       "lang": "ko",
       "emoji": "💹",
       "isMarketRelated": false
-    },
-    {
-      "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-      "summary": "The G20’s Doral Declaration prioritizes growth and energy security, uses Trump’s term for AI and omits climate change and the war in Ukraine.",
-      "link": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
-      "pubDate": "2026-12-16T10:21:11.000Z",
-      "source": "CNBC",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
     },
     {
       "title": "“원금손실? 내 일은 아니겠지”…경고에도 100조 넘은 파생결합상품",
@@ -415,6 +555,16 @@
       "isMarketRelated": true
     },
     {
+      "title": "삼성 투자 美 기업, '암 진단 제품' FDA 승인…\"채혈로 암 찾는다\"",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121647927",
+      "pubDate": "2026-12-16T10:16:17.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
       "title": "500여번 넘게 아이 때렸는데, 피해규모 더 늘어났다…학부모들은 눈물만",
       "summary": "원아 휴대전화로 폭행·기저귀로 얼굴가격 강릉 어린이집 보육교사 5명 아이들 학대 “537차례 학대 혐의, 325건 추가 발견돼”강원 강릉의 한 어린이집에서 원아들을 상습적으로 학..",
       "link": "https://www.mk.co.kr/news/society/12235987",
@@ -425,16 +575,6 @@
       "isMarketRelated": false
     },
     {
-      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-      "summary": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
-      "link": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-      "pubDate": "2026-12-16T10:12:03.000Z",
-      "source": "CNBC",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
-    },
-    {
       "title": "이반석 갤럭시아SM 대표, 웰니버스 어워즈 ‘올해의 기업인 대상’ 수상",
       "summary": "갤럭시아에스엠(갤럭시아SM)의 이반석 대표가 국내 웰니스 산업 발전과 건강한 생활문화 확산에 기여한 공로를 인정받아 ‘올해의 기업인 대상’을 수상했다. 갤럭시아SM은 이 대표가 지..",
       "link": "https://www.mk.co.kr/news/business/12235985",
@@ -443,6 +583,16 @@
       "lang": "ko",
       "emoji": "💹",
       "isMarketRelated": false
+    },
+    {
+      "title": "\"삼성 지분 15% 달라\"…트럼프도 질책한 러트닉 무리수",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121647627",
+      "pubDate": "2026-12-16T09:55:55.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
     },
     {
       "title": "‘검사 면직’ 처분받은 박상용 “조작기소 특검법 헌법소원 청구할 것”",
@@ -465,43 +615,193 @@
       "isMarketRelated": false
     },
     {
-      "title": "경과원, 제3회 판다포럼 개최…AI 시대 중소기업 생존 전략 모색",
-      "summary": "경기도경제과학진흥원이 인공지능(AI) 확산에 따른 노동시장 변화에 대응하고 중소기업과 스타트업의 경쟁력을 높이기 위한 업무 혁신 방안 모색에 나섰다. 경과원은 16일 수원사무소 코..",
-      "link": "https://www.mk.co.kr/news/society/12235974",
-      "pubDate": "2026-12-16T09:20:39.000Z",
-      "source": "매일경제",
+      "title": "기업들, 데이터센터 투자 속도전…'알짜 자산'도 판다",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121646371",
+      "pubDate": "2026-12-16T09:18:40.000Z",
+      "source": "한국경제",
       "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": true
-    },
-    {
-      "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
-      "summary": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
-      "link": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
-      "pubDate": "2026-12-16T07:26:47.000Z",
-      "source": "CNBC",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
-    },
-    {
-      "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
-      "summary": "H&R Block will pay $5 million in a multi-state settlement for sending eligible customers away from free tax filing services. Here's what to know.",
-      "link": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
-      "pubDate": "2026-12-15T21:46:32.000Z",
-      "source": "CNBC",
-      "lang": "en",
-      "emoji": "📊",
+      "emoji": "📈",
       "isMarketRelated": false
     },
     {
-      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-      "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
-      "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-      "pubDate": "2026-12-15T20:34:26.000Z",
-      "source": "CNBC",
-      "lang": "en",
-      "emoji": "📊",
+      "title": "가격 100배 뛰어도 어쩔 수 없다…중국이 쥔 '반도체 목줄'",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121646241",
+      "pubDate": "2026-12-16T09:15:31.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "美, 데이터센터에 전력세 매기나",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121646281",
+      "pubDate": "2026-12-16T09:13:59.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "日, 안보 3문서에 '핵잠 검토' 명시",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121646291",
+      "pubDate": "2026-12-16T09:13:41.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "'직원 1500명에 AI 맘껏 쓰게 했더니…' CEO가 한숨 쉰 이유",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121646321",
+      "pubDate": "2026-12-16T09:13:15.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "M&A 자문 1건에 1.3억弗 받은 골드만",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121646301",
+      "pubDate": "2026-12-16T09:12:51.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "[포토] 러·우크라 전쟁포로 교환",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121646311",
+      "pubDate": "2026-12-16T09:12:35.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "\"트럼프는 앵그리 버드\"…英대사 메모유출 파문",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121646651",
+      "pubDate": "2026-12-16T09:06:39.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "해운·필수소비재株 웃었다 [한경 프리미엄9 TODAY]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121646541",
+      "pubDate": "2026-12-16T09:01:20.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "아슬아슬 코스피…올 상승분 모두 반납한 나스닥",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121646121",
+      "pubDate": "2026-12-16T08:38:25.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "한국 증시 흔드는 MSCI ETF 분배금",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121646111",
+      "pubDate": "2026-12-16T08:37:00.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "미래에셋증권 'MAPS'에 토큰화 자산 플랫폼 열어",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121646181",
+      "pubDate": "2026-12-16T08:36:08.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "약세장 버티는 고배당주…삼전, 올 배당금 11배 늘리나",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121646141",
+      "pubDate": "2026-12-16T08:35:50.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "내년부터 모든 증권사 유동성 규제…종투사 3년·중소형 5년 걸쳐 상향",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121645776",
+      "pubDate": "2026-12-16T08:35:47.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "70년 '영업이익 룰' 바뀐다…IFRS18 도입땐 멀쩡한 기업도 적자",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121645241",
+      "pubDate": "2026-12-16T08:28:52.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "지주사 영업이익서, 계열사 순익 빠진다",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026121645231",
+      "pubDate": "2026-12-16T08:26:45.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "'소비 한파' 덮친 백화점·의류주… 증권가가 꼽은 반등 시점은",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612163635i",
+      "pubDate": "2026-12-16T08:21:48.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "AI 불안에 더해진 'R의 공포'…이번주가 마지막 고비 될까",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612164100i",
+      "pubDate": "2026-12-16T08:06:49.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "치열해진 'AI 비서' 경쟁…인프라·결제주 웃고, 플랫폼·여행주 흔들렸다",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612163990i",
+      "pubDate": "2026-12-16T07:37:27.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
       "isMarketRelated": true
     }
   ]
