@@ -1,18 +1,418 @@
 {
-  "updatedAt": "2027-01-01T10:35:21.863Z",
-  "updatedAtKST": "2027-01-01 19:35:21 KST",
+  "updatedAt": "2027-01-01T17:00:03.466Z",
+  "updatedAtKST": "2027-01-02 02:00:03 KST",
   "totalCount": 80,
-  "marketRelatedCount": 31,
+  "marketRelatedCount": 32,
   "items": [
     {
-      "title": "BYD posts weakest sales growth in six years as competition intensifies",
+      "title": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share",
       "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
-      "pubDate": "2027-01-01T10:30:21.000Z",
+      "link": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
+      "pubDate": "2027-01-01T16:42:19.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": true
+    },
+    {
+      "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
+      "pubDate": "2027-01-01T16:36:14.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": true
+    },
+    {
+      "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
+      "summary": "“We’re both married, and over the decades we’ve raised children.”",
+      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "pubDate": "2027-01-01T16:01:00.000Z",
+      "source": "MarketWatch",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": false
+    },
+    {
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "pubDate": "2027-01-01T16:00:00.000Z",
+      "source": "MarketWatch",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": false
+    },
+    {
+      "title": "Israel stocks lower at close of trade; TA 35 down 0.09%",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703",
+      "pubDate": "2027-01-01T15:55:02.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": true
+    },
+    {
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "pubDate": "2027-01-01T15:45:00.000Z",
+      "source": "MarketWatch",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": false
+    },
+    {
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "pubDate": "2027-01-01T15:35:00.000Z",
+      "source": "MarketWatch",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": false
+    },
+    {
+      "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
+      "summary": "“He has given them until March 2027 to move out.”",
+      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "pubDate": "2027-01-01T15:32:00.000Z",
+      "source": "MarketWatch",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": false
+    },
+    {
+      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to",
+      "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+      "pubDate": "2027-01-01T14:51:00.000Z",
+      "source": "MarketWatch",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+      "summary": "2026 was supposed to be a reset for the housing market. It wasn’t.",
+      "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+      "pubDate": "2027-01-01T14:48:00.000Z",
+      "source": "MarketWatch",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "서울역 진입하던 KTX, 선로 무단 진입자와 충돌…1명 부상",
+      "summary": "1일 오후 9시26분께 서울 용산구 서울역으로 진입하던 고속철도(KTX) 열차가 선로에 무단 진입한 사람과 충돌하는 사고가 발생했다. 이 사고로 부상을 입은 선로 무단 진입자는 오..",
+      "link": "https://www.mk.co.kr/news/society/12247897",
+      "pubDate": "2027-01-01T14:24:24.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
+      "pubDate": "2027-01-01T14:12:21.000Z",
       "source": "Investing.com",
       "lang": "en",
       "emoji": "💰",
       "isMarketRelated": false
+    },
+    {
+      "title": "Thursday insider buys and sells: Energy, biotech, and more",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/thursday-insider-buys-and-sells-energy-biotech-and-more-93CH-5109683",
+      "pubDate": "2027-01-01T14:01:26.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": false
+    },
+    {
+      "title": "[속보] 서울역 진입하던 KTX에 사상사고로 정차…“선로 무단진입”",
+      "summary": "",
+      "link": "https://www.mk.co.kr/news/society/12247895",
+      "pubDate": "2027-01-01T13:46:33.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "쿠바만 때리긴 아쉬웠나…이란 공격작전 꺼내든 美·이스라엘",
+      "summary": "중동전문 매체 잇따라 보도 이스라엘은 안보내각 소집 트럼프 “공습 임박은 아냐” 美의회 출범전 공습 가능성 확전경고 이란, 협상 여지도 美국채금리 27년만에 최고이스라엘이 이란에 ..",
+      "link": "https://www.mk.co.kr/news/world/12247893",
+      "pubDate": "2027-01-01T13:27:15.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
+      "summary": "“I don’t like the idea of him being retired while I’m still working.”",
+      "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+      "pubDate": "2027-01-01T13:15:00.000Z",
+      "source": "MarketWatch",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "이스라엘에 美 급유기 도착…이란 공습 임박했나",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2027010154267",
+      "pubDate": "2027-01-01T12:40:00.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "2027년 떠나 2026년 도착…시간여행 항공편이 뭐길래?",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2027010154037",
+      "pubDate": "2027-01-01T12:28:37.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "트럼프, 민주당 의회 출범 직전 '워싱턴 골프장 개조' 승인",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2027010154217",
+      "pubDate": "2027-01-01T12:22:33.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "pubDate": "2027-01-01T12:15:00.000Z",
+      "source": "MarketWatch",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": false
+    },
+    {
+      "title": "새해 첫날부터 호르무즈서 유조선 피격…인근 선박에 주의보",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2027010154107",
+      "pubDate": "2027-01-01T12:12:24.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "“여보, 내가 어제라도 사자고 했잖아”…170만원 인상에 부담 커진 예비 차주들",
+      "summary": "새해 첫날 테슬라 가격 인상 모델Y·모델3 최대 170만원↑ 보조금·세제 혜택까지 줄어새해 첫날 테슬라가 국내 전기차 가격표를 바꿨다. 모델Y와 모델3의 고가 트림 가격은 최대 1..",
+      "link": "https://www.mk.co.kr/news/business/12247889",
+      "pubDate": "2027-01-01T11:51:34.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "새해 첫날 이스라엘 공격에 가자지구서 최소 13명 사망",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2027010154097",
+      "pubDate": "2027-01-01T11:45:28.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "BYD posts weakest sales growth in six years as competition intensifies",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
+      "pubDate": "2027-01-01T11:36:19.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": false
+    },
+    {
+      "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-5109675",
+      "pubDate": "2027-01-01T11:30:21.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": true
+    },
+    {
+      "title": "“586 운동권의 비참한 말로”…주진우, AI에 ‘曺 탄핵논리’ 물은 김민석 맹공",
+      "summary": "김민석, 본회의장서 제미나이에 ‘헌재 심판 승복이 삼권분립에 적합한 논리’ 질문 주진우 “권력만 좇고 논리는 없는 민주당 현주소” 金, 새해 첫날 DJ·盧 묘역 참배하고 文 예방이..",
+      "link": "https://www.mk.co.kr/news/politics/12247888",
+      "pubDate": "2027-01-01T11:23:10.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": true
+    },
+    {
+      "title": "“돈 아끼려고 마트 갔더니 입장료 내라?”…전 세계 홀린 변호사의 장사법 [흥부전]",
+      "summary": "코스트코분명히 산 게 별로 없는데 계산대에 찍힌 금액은 어느새 10만원을 훌쩍 넘긴다. 큰맘 먹고 소고기를 산 것도, 비싼 와인을 한 병 담은 것도 아닌데 말이다. 영수증을 찬찬히..",
+      "link": "https://www.mk.co.kr/news/world/12247885",
+      "pubDate": "2027-01-01T11:15:57.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "“뭔 냄새야? 여자 태웠어?” 오해 받을수도…향기 입히는 고급차",
+      "summary": "글로벌 고급차 ‘향기전쟁’ 중 제너시스는 방향시스템 도입 렉서스·벤츠·BMW도 가세글로벌 고급차 시장에서 소비자들의 후각을 사로잡기 위한 ‘향기 전쟁’이 벌어지고 있다. 중국을 필..",
+      "link": "https://www.mk.co.kr/news/business/12247884",
+      "pubDate": "2027-01-01T11:14:27.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "“항공권 안끊을수가 없네”…달러 1200원·엔화 700원대 전망 나왔다",
+      "summary": "전문가·기관 올해 원화값 전망 상반기 1300~1350원 예상 반도체 피크아웃땐 약세 우려 한미 금리차도 원화값에 부담 엔화는 700원대 진입 가능성지난해 달러당 원화값은 어느 때..",
+      "link": "https://www.mk.co.kr/news/economy/12247883",
+      "pubDate": "2027-01-01T11:12:46.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": true
+    },
+    {
+      "title": "“마러라고, 쿠바드론 사정권”…카스트로 아닌 트럼프 발언이라고?",
+      "summary": "美, 핵시설에 드론 방어체계 쿠바 겨냥 매카시즘 반공법도널드 트럼프 미국 대통령이 자신의 사저인 플로리다주 마러라고 별장까지 쿠바의 드론 사정권에 있다는 주장을 폈다. 미 핵무기 ..",
+      "link": "https://www.mk.co.kr/news/world/12247882",
+      "pubDate": "2027-01-01T11:11:15.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": true
+    },
+    {
+      "title": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5109672",
+      "pubDate": "2027-01-01T11:00:16.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": true
+    },
+    {
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirement",
+      "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "pubDate": "2027-01-01T11:00:01.000Z",
+      "source": "CNBC",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": true
+    },
+    {
+      "title": "레오 14세 교황 \"기술 발전 가속화, 구원 보장 못해\"",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2027010153717",
+      "pubDate": "2027-01-01T10:49:56.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "이란, 사우디 등 5개국 외무장관 초청…내주 테헤란 회의 추진",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2027010153667",
+      "pubDate": "2027-01-01T10:42:34.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "세무냥이 수석 합격 비밀은 ‘AI 계정 20개’?…경찰, 여친까지 수사 확대",
+      "summary": "초소형 카메라·개조 계산기로 문제 전송 AI 답안 다시 시험장으로세무사 시험에서 인공지능(AI)을 이용해 부정행위를 저지른 수석 합격자가 범행을 위해 여자친구와 가족의 구글·AI ..",
+      "link": "https://www.mk.co.kr/news/society/12247879",
+      "pubDate": "2027-01-01T10:37:02.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": true
+    },
+    {
+      "title": "뉴스로 본 것보다 나았던 2026년(2026 Was Better Than It Sounded) [이번주 WSJ]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202701015347i",
+      "pubDate": "2027-01-01T10:19:22.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "쿠바와 '국제법'이라는 환상(Cuba and the 'International Law' Fantasy) [이번주 WSJ]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202701015348i",
+      "pubDate": "2027-01-01T10:18:51.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "인구 이동이 바꾸는 미국의 선거 지형(U.S. Migration and Its Electoral Consequences) [이번주 WSJ]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202701015349i",
+      "pubDate": "2027-01-01T10:18:29.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "미국 안보를 위협하는 직무유기(A Dangerous Dereliction on U.S. Defenses) [이번주 WSJ]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202701015351i",
+      "pubDate": "2027-01-01T10:18:01.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "미국 자본주의의 조용한 호황(America's Quiet Capitalist Boom) [이번주 WSJ]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202701015352i",
+      "pubDate": "2027-01-01T10:17:34.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "서민을 위한 중앙은행(A Federal Reserve for Main Street) [이번주 WSJ]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202701015353i",
+      "pubDate": "2027-01-01T10:17:09.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
     },
     {
       "title": "유럽 새해맞이 폭죽 사고 잇따라…최소 4명 사망",
@@ -75,66 +475,6 @@
       "isMarketRelated": false
     },
     {
-      "title": "눈 하나로 먹고살던 마을인데 '초비상'…일본에 닥친 위기",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2027010152381",
-      "pubDate": "2027-01-01T09:00:58.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "글로벌 국부펀드, 中 투자 4배 늘렸다",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2027010152361",
-      "pubDate": "2027-01-01T09:00:27.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": true
-    },
-    {
-      "title": "라울 카스트로, 美 공습 뒤 첫 성명 \"장애물 극복할 것\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2027010153067",
-      "pubDate": "2027-01-01T08:58:35.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "AI 수혜주 '보는 눈' 바뀐 월가",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2027010152271",
-      "pubDate": "2027-01-01T08:55:49.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": true
-    },
-    {
-      "title": "뉴스로 본 것보다 나았던 2026년(2026 Was Better Than It Sounded) [이번주 WSJ]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202701015296i",
-      "pubDate": "2027-01-01T08:48:17.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "쿠바와 '국제법'이라는 환상(Cuba and the 'International Law' Fantasy) [이번주 WSJ]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202701015295i",
-      "pubDate": "2027-01-01T08:46:42.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
       "title": "[단독] 두달만에 8천만원→3억원…경기도 ‘주먹구구 재초환’ 대혼란",
       "summary": "경기도 재초환 대상 15곳 분석 2개월만에 부담금 64% 늘어 시군마다 통계 관리 제각각 재건축 사업 불확실성 키워재건축초과이익환수제(재초환)가 수도권 주택 공급의 걸림돌이 될 수..",
       "link": "https://www.mk.co.kr/news/realestate/12247860",
@@ -149,176 +489,6 @@
       "summary": "[한중일 톺아보기-189]“台灣♡Jensen.” 지난 11월 16일 오후 6시, 대만의 상징 타이베이101 외벽에 하트가 등장했습니다. ‘대만은 젠슨을 사랑한다’는 문구를 비롯해 ..",
       "link": "https://www.mk.co.kr/news/business/12247859",
       "pubDate": "2027-01-01T08:45:08.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
-      "title": "인구 이동이 바꾸는 미국의 선거 지형(U.S. Migration and Its Electoral Consequences) [이번주 WSJ]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202701015294i",
-      "pubDate": "2027-01-01T08:44:55.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "관세·전쟁으로 시작한 트럼프",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2027010152631",
-      "pubDate": "2027-01-01T08:43:35.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": true
-    },
-    {
-      "title": "[단독] 175억 고지서, 우편함에 덜렁 꽂고 끝…법적분쟁 빌미준 구청",
-      "summary": "강남 첫 재초환 부과 현장 조합장 자택 부재 이유로 “수령확인 안해 효력 논란”강남권 첫 재건축초과이익환수제(재초환) 부담금 부과 단지인 반포현대에서 175억원에 달하는 부담금 고..",
-      "link": "https://www.mk.co.kr/news/realestate/12247857",
-      "pubDate": "2027-01-01T08:43:30.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
-      "title": "서민을 위한 중앙은행(A Federal Reserve for Main Street) [이번주 WSJ]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202701015220i",
-      "pubDate": "2027-01-01T08:43:27.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": true
-    },
-    {
-      "title": "미국 안보를 위협하는 직무유기(A Dangerous Dereliction on U.S. Defenses) [이번주 WSJ]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202701015258i",
-      "pubDate": "2027-01-01T08:41:28.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "‘쾅’ 새해 첫날 한파 속 서울 도로 곳곳서 추돌사고",
-      "summary": "경부고속도로·강변북로서 잇따라 버스·승용차 추돌 4명 부상 병원 이송새해 첫날인 1일 한파 속 서울 곳곳에서 차량 다중추돌 사고가 잇따랐다. 연합뉴스에 따르면 이날 오전 9시 5..",
-      "link": "https://www.mk.co.kr/news/society/12247856",
-      "pubDate": "2027-01-01T08:39:19.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
-      "title": "미국 자본주의의 조용한 호황(America's Quiet Capitalist Boom) [이번주 WSJ]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202701015260i",
-      "pubDate": "2027-01-01T08:39:13.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "메모리만 만들면 1위 못지켜 … '차세대 후공정'에 사활 걸어야 [초기술강국 α 알파코리아]",
-      "summary": "지난 한 해 한국의 경제 성적표는 신기록 행진 그 자체였다. 사상 최초 연간 수출 1조달러 돌파에 역대 최대 무역수지 흑자, 첫 글로벌 수출 4강까지 화려하기만 하다. 하지만 내부..",
-      "link": "https://www.mk.co.kr/news/economy/12247854",
-      "pubDate": "2027-01-01T08:36:36.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
-      "title": "진대제 D램 신화 일군 'Mr. 반도체' … 박성현 AI칩 유니콘 이끄는 실력자 [초기술강국 α 알파코리아]",
-      "summary": "대한민국 반도체 산업의 시계는 두 번 크게 요동쳤다. 한 번은 1980~1990년대 '백지상태'에서 D램 세계 1위 신화를 써내려가던 때였고, 또 한 번은 인공지능(AI) 거대언어..",
-      "link": "https://www.mk.co.kr/news/business/12247855",
-      "pubDate": "2027-01-01T08:36:36.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": true
-    },
-    {
-      "title": "\"D램칩 다음 승부처는 패키징 생태계\" [초기술강국 α 알파코리아]",
-      "summary": "\"한국이 과거엔 '패스트 팔로어'로 선진 기술 국가들을 따라갔지만, 지금은 '퍼스트 무버'로 시장을 압도하고 있다. 추격하는 중국과 격차를 벌리려면 글로벌 시장에서 한국 기술의 경..",
-      "link": "https://www.mk.co.kr/news/business/12247852",
-      "pubDate": "2027-01-01T08:36:20.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
-      "title": "작년 수출 1조1931억달러 '세계 4강'",
-      "summary": "지난해 우리나라 연간 수출액이 1조2000억달러에 육박하며 사상 처음으로 1조달러 시대를 열었다. 2025년 수출 7000억달러 고지를 밟은 지 불과 1년 만에 거둔 성과다. ..",
-      "link": "https://www.mk.co.kr/news/economy/12247849",
-      "pubDate": "2027-01-01T08:36:18.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": true
-    },
-    {
-      "title": "트럼프 \"美에 공장지으면 車관세 10%로 낮출 것\"",
-      "summary": "도널드 트럼프 미국 대통령이 새해부터 한국과 캐나다 등 동맹국을 향해 관세를 무기로 한 '강온 양면책'을 펼치고 나섰다. 미국에 자동차 공장을 신증설하는 기업에 대해서는 차량 관..",
-      "link": "https://www.mk.co.kr/news/world/12247848",
-      "pubDate": "2027-01-01T08:36:17.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": true
-    },
-    {
-      "title": "카슈미르 눈사태로 최소 30명 사망…통신 끊겨 늦게 확인",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2027010151987",
-      "pubDate": "2027-01-01T08:34:49.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "프리미어12·아시안컵 … 올림픽 없어도 뜨거운 K스포츠",
-      "summary": "올림픽도, 남자 축구 월드컵도 없다. 그러나 지구촌 스포츠 스타들의 정상 도전은 쉴 틈 없이 이어진다. 2027년 정미년에는 수영, 육상 등 각 종목 세계선수권대회가 잇따라 열리고..",
-      "link": "https://www.mk.co.kr/news/sports/12247844",
-      "pubDate": "2027-01-01T08:34:21.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
-      "title": "오늘의 운세 2027년 1월 2일 土(음력 11월 25일)·2027년 1월 3일 日(음력 11월 26일)",
-      "summary": "",
-      "link": "https://www.mk.co.kr/news/society/12247845",
-      "pubDate": "2027-01-01T08:34:21.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
-      "title": "영국, 2009년 이후 출생자에 담배 판매 영구 금지",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2027010151977",
-      "pubDate": "2027-01-01T08:33:56.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": true
-    },
-    {
-      "title": "천정부지로 뛰는 재건축 비용 … 강남 은마, 가구당 9억 필요",
-      "summary": "서울 강남권 고가 아파트의 문제로 여겨졌던 재건축초과이익환수제(재초환) 여파가 서울 외곽과 경기도를 넘어 지방으로 확산하고 있다. 사업 추진 당시만 해도 부담금이 미미할 것으로 ..",
-      "link": "https://www.mk.co.kr/news/realestate/12247843",
-      "pubDate": "2027-01-01T08:33:25.000Z",
       "source": "매일경제",
       "lang": "ko",
       "emoji": "💹",
@@ -385,16 +555,6 @@
       "isMarketRelated": true
     },
     {
-      "title": "China vows countermeasures over US law banning Chinese cars",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638",
-      "pubDate": "2027-01-01T05:12:19.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": false
-    },
-    {
       "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
       "summary": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes",
       "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
@@ -402,56 +562,6 @@
       "source": "CNBC",
       "lang": "en",
       "emoji": "📊",
-      "isMarketRelated": false
-    },
-    {
-      "title": "NIO says Dec EV deliveries fall 26%",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/nio-says-dec-ev-deliveries-fall-26-93CH-5109637",
-      "pubDate": "2027-01-01T04:46:07.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": false
-    },
-    {
-      "title": "Li Auto December deliveries fall 6%",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/li-auto-december-deliveries-fall-6-93CH-5109636",
-      "pubDate": "2027-01-01T04:45:42.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": false
-    },
-    {
-      "title": "XPENG says Dec deliveries jump 61%",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/xpeng-says-dec-deliveries-jump-61-93CH-5109635",
-      "pubDate": "2027-01-01T04:45:39.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": false
-    },
-    {
-      "title": "Anthropic says Claude ‘unintentionally’ sent user data to third party",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-says-claude-unintentionally-sent-user-data-to-third-party-5109634",
-      "pubDate": "2027-01-01T04:11:34.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": false
-    },
-    {
-      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
-      "pubDate": "2027-01-01T03:18:19.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
       "isMarketRelated": false
     },
     {
@@ -463,16 +573,6 @@
       "lang": "ko",
       "emoji": "📈",
       "isMarketRelated": false
-    },
-    {
-      "title": "China court declares Evergrande’s main property unit bankrupt",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/china-court-declares-evergrandes-main-property-unit-bankrupt-5109618",
-      "pubDate": "2027-01-01T02:18:25.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": true
     },
     {
       "title": "'-30%' 엔비디아 곡소리 나는데…\"그래도 사라\"는 까닭",
@@ -535,16 +635,6 @@
       "isMarketRelated": true
     },
     {
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "pubDate": "2026-12-31T23:45:00.000Z",
-      "source": "MarketWatch",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": false
-    },
-    {
       "title": "트럼프가 망친 마지막 날…\"다리오 황제\" 앤트로픽 6% 폭락 [김현석의 월스트리트나우]",
       "summary": "",
       "link": "https://www.hankyung.com/article/202701014666i",
@@ -553,16 +643,6 @@
       "lang": "ko",
       "emoji": "📈",
       "isMarketRelated": true
-    },
-    {
-      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "pubDate": "2026-12-31T23:31:00.000Z",
-      "source": "MarketWatch",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": false
     },
     {
       "title": "같은 값에 주식 팔아도 세금 다르다…올해부터 달라지는 주식 제도",
@@ -580,26 +660,6 @@
       "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
       "pubDate": "2026-12-31T23:22:08.000Z",
       "source": "CNBC",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
-    },
-    {
-      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "pubDate": "2026-12-31T23:15:00.000Z",
-      "source": "MarketWatch",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": false
-    },
-    {
-      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-      "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to",
-      "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-      "pubDate": "2026-12-31T23:07:00.000Z",
-      "source": "MarketWatch",
       "lang": "en",
       "emoji": "📊",
       "isMarketRelated": true
@@ -645,20 +705,20 @@
       "isMarketRelated": false
     },
     {
-      "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-      "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn ",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-      "pubDate": "2026-12-31T20:35:00.000Z",
-      "source": "MarketWatch",
+      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+      "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "pubDate": "2026-12-31T20:07:56.000Z",
+      "source": "CNBC",
       "lang": "en",
       "emoji": "📊",
       "isMarketRelated": true
     },
     {
-      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-      "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-      "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "pubDate": "2026-12-31T20:07:56.000Z",
+      "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+      "pubDate": "2026-12-31T19:29:07.000Z",
       "source": "CNBC",
       "lang": "en",
       "emoji": "📊",
@@ -675,46 +735,6 @@
       "isMarketRelated": true
     },
     {
-      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-      "summary": "2026 was supposed to be a reset for the housing market. It wasn’t.",
-      "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
-      "pubDate": "2026-12-31T19:21:00.000Z",
-      "source": "MarketWatch",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
-    },
-    {
-      "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-      "summary": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
-      "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-      "pubDate": "2026-12-31T18:43:00.000Z",
-      "source": "MarketWatch",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
-    },
-    {
-      "title": "How the stock market has been transformed heading into 2027",
-      "summary": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
-      "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-      "pubDate": "2026-12-31T18:16:00.000Z",
-      "source": "MarketWatch",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
-    },
-    {
-      "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
-      "summary": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from",
-      "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
-      "pubDate": "2026-12-31T18:01:00.000Z",
-      "source": "MarketWatch",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": false
-    },
-    {
       "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
       "summary": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
       "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
@@ -723,16 +743,6 @@
       "lang": "en",
       "emoji": "📊",
       "isMarketRelated": true
-    },
-    {
-      "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-      "summary": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
-      "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
-      "pubDate": "2026-12-31T17:37:44.000Z",
-      "source": "CNBC",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": false
     },
     {
       "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
@@ -753,16 +763,6 @@
       "lang": "en",
       "emoji": "📊",
       "isMarketRelated": false
-    },
-    {
-      "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-      "summary": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at ris",
-      "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
-      "pubDate": "2026-12-31T16:20:58.000Z",
-      "source": "CNBC",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
     },
     {
       "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
