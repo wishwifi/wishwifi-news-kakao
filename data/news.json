@@ -1,27 +1,367 @@
 {
-  "updatedAt": "2027-01-02T01:50:20.174Z",
-  "updatedAtKST": "2027-01-02 10:50:20 KST",
-  "totalCount": 79,
-  "marketRelatedCount": 44,
+  "updatedAt": "2027-01-02T09:50:13.286Z",
+  "updatedAtKST": "2027-01-02 18:50:13 KST",
+  "totalCount": 80,
+  "marketRelatedCount": 35,
   "items": [
     {
-      "title": "Trump says the U.S. has launched airstrikes against Iran",
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
       "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
       "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "pubDate": "2027-01-02T01:47:44.000Z",
+      "pubDate": "2027-01-02T09:37:55.000Z",
       "source": "CNBC",
       "lang": "en",
       "emoji": "📊",
       "isMarketRelated": true
     },
     {
-      "title": "美 에너지 주식, AI주 압도…이란 대공습에 올해도 ‘기름주’ 담아야 하나",
-      "summary": "작년 XLE 총수익률 40% S&P500은 6% 그쳐 대조 빅테크 부진 속 에너지 주도 배당주로 변동성 낮출 필요2026년 미국 증시에서 가장 돋보인 업종은 에너지였다. 인공지능(..",
-      "link": "https://www.mk.co.kr/news/business/12247967",
-      "pubDate": "2027-01-02T01:36:43.000Z",
+      "title": "중국 헝다 부동산 결국 파산…갚을 돈 240조, 현금성 자산은 고작 761억뿐",
+      "summary": "중국 부동산 위기의 상징으로 꼽히는 헝다(恒大·에버그란데)그룹의 핵심 자회사가 결국 파산했다. 2일 중국신문망과 싱가포르 연합조보 등 외신에 따르면 중국 광둥성 광저우시 중급인민법..",
+      "link": "https://www.mk.co.kr/news/world/12248039",
+      "pubDate": "2027-01-02T09:04:31.000Z",
       "source": "매일경제",
       "lang": "ko",
       "emoji": "💹",
+      "isMarketRelated": true
+    },
+    {
+      "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+      "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman",
+      "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+      "pubDate": "2027-01-02T08:56:20.000Z",
+      "source": "CNBC",
+      "lang": "en",
+      "emoji": "📊",
+      "isMarketRelated": false
+    },
+    {
+      "title": "“이란, 탄저균 쏘면 2만3000명 사망”…美 기밀 문건 공개, 갑자기 왜?",
+      "summary": "백악관, 기밀해제 문건 4쪽 공개 CNN “임박한 위협 정보 없어” 이란은 개발설 전면 부인미국 정부가 이란의 화학·생물무기 공격으로 이스라엘 텔아비브가 입을 피해를 추정한 기밀문..",
+      "link": "https://www.mk.co.kr/news/world/12248033",
+      "pubDate": "2027-01-02T08:40:43.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "\"한국 여행 땐 조심하세요\"…블로거 부부 '온돌'에 깜짝",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2027010260367",
+      "pubDate": "2027-01-02T08:39:04.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "[속보] 정부 “국제유가 급등시, 휘발유 최고가격제 재도입 검토”",
+      "summary": "[속보] 정부 “국제유가 급등시, 휘발유 최고가격제 재도입 검토”",
+      "link": "https://www.mk.co.kr/news/world/12248029",
+      "pubDate": "2027-01-02T08:16:10.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "\"캠핑장인 줄\"…길바닥서 새해 맞은 중국인 사연 보니",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2027010260327",
+      "pubDate": "2027-01-02T08:08:07.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "'쿠바 공습' 이후 이란 재폭격…트럼프, 10일 전부터 계획했다",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202701025606i",
+      "pubDate": "2027-01-02T07:40:03.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "[속보] 정부 “국제유가 급등시 휘발유 최고가격제 재도입 검토”",
+      "summary": "미국과 이스라엘의 이란 공습 재개로 국제유가 상승 우려가 커지자 정부가 휘발유 최고가격제 재도입 가능성을 열어뒀다. 국제유가 안정세를 반영해 제도를 해제한 지 이틀 만이다. 다만 ..",
+      "link": "https://www.mk.co.kr/news/economy/12248019",
+      "pubDate": "2027-01-02T07:20:56.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "[속보] \"이란 최고지도자 사망 가능성\"…이스라엘도 통보",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2027010259847",
+      "pubDate": "2027-01-02T06:56:21.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "[속보] 이란 대통령 “침략자들에 파괴적 대응”",
+      "summary": "[속보] 이란 대통령 “침략자들에 파괴적 대응”",
+      "link": "https://www.mk.co.kr/news/world/12248014",
+      "pubDate": "2027-01-02T06:42:43.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "[속보] 이란 대통령 \"침략자들에 파괴적으로 대응할 것\"",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2027010259917",
+      "pubDate": "2027-01-02T06:38:18.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "[속보] 이란 대통령 “침략자들에 파괴적으로 대응할 것”",
+      "summary": "마수드 페제시키안 이란 대통령이 미국과 이스라엘의 공습 재개에 강력한 보복을 예고했다. 로이터통신 등에 따르면 페제시키안 대통령은 2일(현지시간) 국영매체를 통해 발표한 성명에서 ..",
+      "link": "https://www.mk.co.kr/news/world/12248013",
+      "pubDate": "2027-01-02T06:38:02.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "“온라인 돈 다 털린다”…AI 해킹 공포에 지폐 유통 폭증",
+      "summary": "캐나다 지폐 주간 최대 증가 정부 권고에 ATM 현금 동나 당국 “예금 안전” 진화 총력“온라인상 내 돈 다 사라질 수 있어 실제 현금 좀 갖고 있어야 겠어요”. 캐나다 정부가 인..",
+      "link": "https://www.mk.co.kr/news/economy/12248007",
+      "pubDate": "2027-01-02T06:22:19.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": true
+    },
+    {
+      "title": "뜨거운 커피 직원에 던졌다…3000만뷰 터진 여대생 결말",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2027010259807",
+      "pubDate": "2027-01-02T06:19:32.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "“낙상·교통사고 속출”…전국에 몰아친 대설·한파, 3일까지 추가 눈 예보",
+      "summary": "3일까지 서해안 등에 추가 눈 예보 전북·전남광주 비상 1단계새해 벽두부터 전국 곳곳에 대설과 한파가 몰아치면서 교통사고와 동상·낙상 사고가 속출했다. 2일 기상청에 따르면 이날 ..",
+      "link": "https://www.mk.co.kr/news/society/12248006",
+      "pubDate": "2027-01-02T06:11:40.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "\"앉으려면 '1인당 73만원' 내세요\"…KFC 매장에 무슨 일이",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2027010259737",
+      "pubDate": "2027-01-02T06:05:45.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "이란, 유엔 안보리에 긴급회의 요청…미·이스라엘 공습 대응",
+      "summary": "이란이 미국과 이스라엘의 공습 재개에 대응해 유엔 안전보장이사회(안보리)에 긴급회의 소집을 요청했다. 이란 국영방송은 2일(현지시간) 골람호세인 다르지 주유엔 이란 차석대사가 안보..",
+      "link": "https://www.mk.co.kr/news/world/12248004",
+      "pubDate": "2027-01-02T06:02:59.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "트럼프 발표 이후 부통령의 메시지…'이란 공습 지지' 없었다",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2027010259567",
+      "pubDate": "2027-01-02T05:58:50.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "[속보] 이란 혁수대 \"페르시아만 터미널 유조선 전면 금지\"",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2027010259507",
+      "pubDate": "2027-01-02T05:44:42.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "이스라엘 국방 수뇌부 “외교적 노력 소진…대이란 군사작전 불가피”",
+      "summary": "이스라엘 국방 수뇌부가 미국과 함께 대이란 공격을 재개한 배경으로 외교적 노력의 한계를 들며 작전의 정당성을 강조했다. 아비그도르 리베르만 이스라엘 국방부 장관은 2일(현지시간) ..",
+      "link": "https://www.mk.co.kr/news/world/12247999",
+      "pubDate": "2027-01-02T05:42:18.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "“미사일·드론 공격, 8개월여만 전면전”…이란, 중동 곳곳 대대적 보복",
+      "summary": "포르도 핵시설 등 이란 전역 피격 이란 안보수장 “동맹국까지 치명타”미국·이스라엘의 대규모 공습 직후 이란이 이스라엘과 중동 내 미군 기지를 겨냥해 미사일·드론 보복에 나서면서 중..",
+      "link": "https://www.mk.co.kr/news/world/12247997",
+      "pubDate": "2027-01-02T05:33:07.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "JetBlue flight lands in Florida with nose gear up",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
+      "pubDate": "2027-01-02T05:24:17.000Z",
+      "source": "Investing.com",
+      "lang": "en",
+      "emoji": "💰",
+      "isMarketRelated": false
+    },
+    {
+      "title": "\"공습 수개월 걸쳐 준비했다\"…이란 공격 배경 봤더니",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2027010259307",
+      "pubDate": "2027-01-02T05:23:40.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "‘美 이란 공격’ 정부 “평화 회복 희망…우려 갖고 예의주시”",
+      "summary": "정부는 미국의 이란 공격 재개와 관련해 “역내 평화와 안정이 조속히 회복되기를 희망한다”는 입장을 2일 밝혔다. 외교부는 이날 “정부는 미국과 이란 간 무력 공격이 재개돼 중동지역..",
+      "link": "https://www.mk.co.kr/news/politics/12247993",
+      "pubDate": "2027-01-02T05:08:19.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "[속보] 미국과 직접 협상했던 이란 의장 “반드시 복수”",
+      "summary": "[속보] 미국과 직접 협상했던 이란 의장 “반드시 복수”",
+      "link": "https://www.mk.co.kr/news/world/12247992",
+      "pubDate": "2027-01-02T05:07:08.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "병오년 개미가 쓸어담은 美 지수·단종레 성적표…'희비교차' [이수의 ETF줌인]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2026123131516",
+      "pubDate": "2027-01-02T05:00:03.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "이란 재타격에 국제유가 들썩…브렌트유 100달러 돌파하나",
+      "summary": "미국과 이스라엘이 이란에 대한 군사작전을 재개하면서 국제유가가 다시 급등할 수 있다는 우려가 커지고 있다. 특히 주요 원유 수송로인 호르무즈 해협의 통항 차질이 현실화할 경우 유가..",
+      "link": "https://www.mk.co.kr/news/world/12247990",
+      "pubDate": "2027-01-02T04:56:26.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": true
+    },
+    {
+      "title": "“공항 찾지 마, 중동 하늘길 또 멈췄다”…두바이 국제공항 등 결항 속출",
+      "summary": "이스라엘 전역·이란 테헤란 공항 운항 중단 카타르항공 “역내 상황 주시”미국과 이스라엘이 2일(현지시간) 이란을 다시 공격하면서 중동 하늘길에도 비상이 걸렸다. 중동의 대표적인 환..",
+      "link": "https://www.mk.co.kr/news/business/12247989",
+      "pubDate": "2027-01-02T04:55:55.000Z",
+      "source": "매일경제",
+      "lang": "ko",
+      "emoji": "💹",
+      "isMarketRelated": false
+    },
+    {
+      "title": "미국과 직접 협상했던 이란 의장마저…\"반드시 복수할 것\"",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2027010259017",
+      "pubDate": "2027-01-02T04:41:44.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "\"올해 투자자의 필승 전략 10가지…AI도 거품 아냐\" [BoA 분석]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202612313670i",
+      "pubDate": "2027-01-02T04:30:01.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": true
+    },
+    {
+      "title": "\"선생님 그만두고 싶어요\"…33년 만에 칼 빼든 중국 [차이나 워치]",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/202701025908i",
+      "pubDate": "2027-01-02T04:27:04.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "이란 공격에 비트코인까지 '휘청'…4072억원 강제 청산",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2027010258977",
+      "pubDate": "2027-01-02T04:09:55.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "[속보] 백악관, 이란 기밀 문건 공개…\"수주 내 화학무기 미사일 1기 무장 가능\"",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2027010258957",
+      "pubDate": "2027-01-02T04:00:00.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "물건 팔아 돈 벌던 일본이 달라졌다…310조 흑자 전망 나온 이유",
+      "summary": "",
+      "link": "https://www.hankyung.com/article/2027010257937",
+      "pubDate": "2027-01-02T03:59:25.000Z",
+      "source": "한국경제",
+      "lang": "ko",
+      "emoji": "📈",
+      "isMarketRelated": false
+    },
+    {
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "pubDate": "2027-01-02T02:26:00.000Z",
+      "source": "MarketWatch",
+      "lang": "en",
+      "emoji": "📊",
       "isMarketRelated": true
     },
     {
@@ -33,306 +373,6 @@
       "lang": "ko",
       "emoji": "📈",
       "isMarketRelated": true
-    },
-    {
-      "title": "[단독] “나도 모르게 빚투”…현금보다 많이 사지는 주식앱, 3년간 제재 0건",
-      "summary": "미수거래 선택 안 해도 초과 주문 체결 금감원, 6월 증권사에 관행 자제 주문 경고창·추가 동의 등 보호장치 제각각 20세 미만 반대매매 상반기 19억원일부 증권사 모바일 앱에서 ..",
-      "link": "https://www.mk.co.kr/news/stock/12247966",
-      "pubDate": "2027-01-02T01:22:44.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": true
-    },
-    {
-      "title": "새해맞이 ‘축하 사격’에 어린이 등 6명 사상…어디길래",
-      "summary": "미국 곳곳에서 새해를 축하한다며 쏜 총알과 잇따른 총격 사건으로 사상자가 속출했다. 1일(현지시간) AP통신 등 외신은 미국 텍사스주 휴스턴의 한 아파트 단지에서 새해맞이 행사 도..",
-      "link": "https://www.mk.co.kr/news/world/12247965",
-      "pubDate": "2027-01-02T01:22:13.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
-      "title": "예전엔 숨기기 바빴는데…데이팅 앱에 '이혼' 공개 사례↑",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2027010257617",
-      "pubDate": "2027-01-02T01:21:48.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "[속보] 피트 헤그세스 美 국방장관 \"혁명수비대 정밀 타격\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202701025768i",
-      "pubDate": "2027-01-02T01:18:50.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-      "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
-      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-      "pubDate": "2027-01-02T01:16:00.000Z",
-      "source": "MarketWatch",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
-    },
-    {
-      "title": "美·이스라엘, 이란 공습…모즈타바 하메네이와 혁명수비대 최고사령관 제거 시도[워싱턴나우+]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202701025714i",
-      "pubDate": "2027-01-02T01:15:44.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "美, 최고지도자 하메네이 조준…이란, 즉각 반격",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202701025763i",
-      "pubDate": "2027-01-02T01:12:28.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "이스라엘 총리, \"이번 공격은 이란의 핵 프로그램 겨냥\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202701025750i",
-      "pubDate": "2027-01-02T01:04:52.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "[속보] 미군 \"대이란 작전 진행중…이란 민간인 실내 머물라\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2027010257387",
-      "pubDate": "2027-01-02T00:56:44.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "[속보] \"두바이서 폭발음 들려\" [AFP]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2027010257377",
-      "pubDate": "2027-01-02T00:56:09.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "브렌트유 4% 뛰어…트럼프, 이란에 \"에너지 기반 시설 공격 말라\" 경고",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202701025725i",
-      "pubDate": "2027-01-02T00:50:31.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": true
-    },
-    {
-      "title": "트럼프, 이란 16개 도시 대공습…“모즈타바 은신처 노린듯”",
-      "summary": "“현대전서 유례 찾기 힘든 공격” 고위급 은신처·핵시설 겨냥한듯새해 첫날인 1일(현지 시각) 도널드 트럼프 미국 대통령의 지시로 이란에 대한 대규모 전투작전이 재개돼 호르무즈 해협..",
-      "link": "https://www.mk.co.kr/news/world/12247959",
-      "pubDate": "2027-01-02T00:49:43.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": true
-    },
-    {
-      "title": "채권액만 240조원…중국 부동산 상징 '헝다' 결국 파산",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2027010257157",
-      "pubDate": "2027-01-02T00:48:28.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": true
-    },
-    {
-      "title": "미, 이란 대규모 공습 재개 … 유가 월요일 급등 주가 급락 예고",
-      "summary": "트럼프 “현대전서 유례 드문 규모”…브렌트유 90달러 이번에도 휴일 전쟁 후 유가 급등·주가 급락 우려 커져미국과 이스라엘이 1일(현지시간) 이란에 대한 대규모 공습을 재개하면서..",
-      "link": "https://www.mk.co.kr/news/economy/12247957",
-      "pubDate": "2027-01-02T00:42:42.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
-      "title": "WSJ \"미국의 이란 공격으로 중동 에너지 공급 차질 우려\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202701025717i",
-      "pubDate": "2027-01-02T00:40:57.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "[속보] 요르단 \"영공 진입 미사일에 대응 중\" [요르단 국영TV]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2027010257197",
-      "pubDate": "2027-01-02T00:39:53.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "강서구 등촌동 우성 66.9㎡ 8억 6300만원 거래… 최근 3년 신고가 [MAI부동산]",
-      "summary": "MAI 부동산 2027년 1월 1일 국토부 실거래가 시스템에 신규 등록된 서울 강서구 등촌동 우성아파트 전용 66.9㎡가 8억 6,300만 원에 거래되며 최근 3년 내 신고가를 기..",
-      "link": "https://www.mk.co.kr/news/realestate/12247950",
-      "pubDate": "2027-01-02T00:39:30.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": true
-    },
-    {
-      "title": "구로구 럭키 59.98㎡ 6억9천만원 거래… 최근 3년 신고가 [MAI부동산]",
-      "summary": "MAI 부동산 2027년 1월 1일 국토부 실거래가 시스템에 신규 등록된 서울 구로구 구로동 럭키 전용 59.98㎡가 6억 9,000만 원에 거래되며 동일 단지·동일 전용면적 기준..",
-      "link": "https://www.mk.co.kr/news/realestate/12247951",
-      "pubDate": "2027-01-02T00:39:30.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": true
-    },
-    {
-      "title": "구로구 신도림태영타운 59.88㎡ 13억 6천만원… 최근 3년 신고가 [MAI부동산]",
-      "summary": "MAI 부동산 2027년 1월 1일 국토교통부 실거래가 시스템에 신규 등록된 서울 구로구 구로동 신도림태영타운 전용 59.88㎡ 거래가 13억 6천만원에 체결되며 동일 면적 기준 ..",
-      "link": "https://www.mk.co.kr/news/realestate/12247952",
-      "pubDate": "2027-01-02T00:39:30.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": true
-    },
-    {
-      "title": "영등포구 문래힐스테이트 137.82㎡ 21억 5500만원 거래… 최근 3년 신고가 [MAI부동산]",
-      "summary": "MAI 부동산 2027년 1월 1일 국토부 실거래가 시스템에 신규 등록된 서울 영등포구 문래동3가 문래힐스테이트 전용 137.82㎡가 21억 5500만원에 거래되며 최근 3년 신고..",
-      "link": "https://www.mk.co.kr/news/realestate/12247953",
-      "pubDate": "2027-01-02T00:39:30.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": true
-    },
-    {
-      "title": "강동구 천호동삼성아파트 114.65㎡ 14억 8500만원 거래…최근 3년 신고가 [MAI부동산]",
-      "summary": "MAI 부동산 2027년 1월 1일 국토부 실거래가 시스템에 신규 등록된 서울 강동구 천호동삼성아파트 전용 114.65㎡가 14억 8500만원에 거래되며 동일 단지·동일 전용면적 ..",
-      "link": "https://www.mk.co.kr/news/realestate/12247954",
-      "pubDate": "2027-01-02T00:39:30.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": true
-    },
-    {
-      "title": "노원구 월계주공2단지 59.97㎡, 7억 2500만원 `최근 3년 신고가` [MAI부동산]",
-      "summary": "MAI 부동산 서울 노원구 월계동 주공2단지에서 전용 59.97㎡ 아파트가 7억 2,500만 원에 거래되며 최근 3년 내 신고가를 기록했다. 항목 내용 항목 내용 준공 1992년 ..",
-      "link": "https://www.mk.co.kr/news/realestate/12247949",
-      "pubDate": "2027-01-02T00:39:26.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": true
-    },
-    {
-      "title": "광진구 광장동 현대3 59.67㎡ 17억 9천만원… 최근 3년 신고가 [MAI부동산]",
-      "summary": "MAI 부동산 2027년 1월 1일 국토교통부 실거래가 시스템에 신규 등록된 서울 광진구 광장동 현대3단지아파트 전용 59.67㎡가 17억 9천만원에 거래되며 최근 3년 내 신고가..",
-      "link": "https://www.mk.co.kr/news/realestate/12247946",
-      "pubDate": "2027-01-02T00:39:16.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": true
-    },
-    {
-      "title": "동대문구 휘경베스트빌현대 59.92㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
-      "summary": "MAI 부동산 서울 동대문구 휘경동 휘경베스트빌현대에서 전용 59.92㎡가 8억 2천만원에 거래되며 최근 3년 내 신고가를 기록했다. 항목 내용 항목 내용 준공 2000년 5월 세..",
-      "link": "https://www.mk.co.kr/news/realestate/12247947",
-      "pubDate": "2027-01-02T00:39:16.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": true
-    },
-    {
-      "title": "강북구 번동 신원 59.96㎡ 4억 9천만원… 최근 3년 신고가 [MAI부동산]",
-      "summary": "MAI 부동산 2027년 1월 1일 국토부 실거래가 시스템에 신규 등록된 서울 강북구 번동 신원 전용 59.96㎡ 거래가 4억 9천만원으로 최근 3년 신고가를 기록했다. 항목 내용..",
-      "link": "https://www.mk.co.kr/news/realestate/12247948",
-      "pubDate": "2027-01-02T00:39:16.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": true
-    },
-    {
-      "title": "트럼프, 새해 첫날 이란 공습 재개…\"역사상 유례없는 대규모 타격\"",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202701025712i",
-      "pubDate": "2027-01-02T00:37:39.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": true
-    },
-    {
-      "title": "이스라엘 “미국과 이란 겨냥 연합작전 개시…핵프로그램 저지 목표”",
-      "summary": "이스라엘군이 미국과 함께 이란을 겨냥한 군사작전에 돌입했다고 2일(현지시간) 밝혔다. 로이터통신과 뉴욕타임스(NYT)에 따르면 이스라엘군은 성명을 통해 “핵 프로그램을 약화시키고 ..",
-      "link": "https://www.mk.co.kr/news/world/12247945",
-      "pubDate": "2027-01-02T00:35:00.000Z",
-      "source": "매일경제",
-      "lang": "ko",
-      "emoji": "💹",
-      "isMarketRelated": false
-    },
-    {
-      "title": "[속보] UAE \"미사일 위협 감지\" [로이터]",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2027010257117",
-      "pubDate": "2027-01-02T00:34:09.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "다시 본격화한 이란전…세계정세 요동",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202701025707i",
-      "pubDate": "2027-01-02T00:33:41.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "JetBlue flight lands in Florida with nose gear up",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
-      "pubDate": "2027-01-01T23:54:05.000Z",
-      "source": "Investing.com",
-      "lang": "en",
-      "emoji": "💰",
-      "isMarketRelated": false
     },
     {
       "title": "\"이런 종목도 있어?\"…고수들이 한달만에 '130% 수익률' 챙긴 비결 [액티브 ETF로 보는 최신 트렌드]",
@@ -655,26 +695,6 @@
       "isMarketRelated": false
     },
     {
-      "title": "택시 시장 뒤흔들었던 우버...로보택시 공세에 주가 29% 급락",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/202701014830i",
-      "pubDate": "2027-01-01T02:19:32.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
-      "title": "'-30%' 엔비디아 곡소리 나는데…\"그래도 사라\"는 까닭",
-      "summary": "",
-      "link": "https://www.hankyung.com/article/2027010148677",
-      "pubDate": "2027-01-01T02:10:17.000Z",
-      "source": "한국경제",
-      "lang": "ko",
-      "emoji": "📈",
-      "isMarketRelated": false
-    },
-    {
       "title": "Trump hikes Canada auto tariffs to 35%",
       "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
       "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
@@ -743,16 +763,6 @@
       "lang": "en",
       "emoji": "📊",
       "isMarketRelated": false
-    },
-    {
-      "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-      "summary": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at ris",
-      "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
-      "pubDate": "2026-12-31T16:20:58.000Z",
-      "source": "CNBC",
-      "lang": "en",
-      "emoji": "📊",
-      "isMarketRelated": true
     },
     {
       "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
